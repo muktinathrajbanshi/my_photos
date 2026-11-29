@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import { DUMMY_ALBUMS_DATA } from "../assets/assets";
-import { FolderHeartIcon } from "lucide-react";
+import { FolderHeartIcon, PlusIcon } from "lucide-react";
 
 const AlbumsPage = () => {
   const { openCreateAlbum } = useOutletContext() || {};
@@ -38,7 +38,10 @@ const AlbumsPage = () => {
             Group your photos into beautiful stories
           </p>
         </div>
-        <button></button>
+        <button>
+          <PlusIcon className="size-4" />
+          <span>New Album</span>
+        </button>
       </div>
     </div>
   );
