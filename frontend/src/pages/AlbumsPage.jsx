@@ -33,6 +33,7 @@ const AlbumsPage = () => {
               </span>
             )}
           </h2>
+          <p>Group your photos into beautiful stories</p>
         </div>
         <button></button>
       </div>
