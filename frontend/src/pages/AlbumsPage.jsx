@@ -26,6 +26,8 @@ const AlbumsPage = () => {
         <div>
           <h2>
             <FolderHeartIcon className="size-6 text-red-600" />
+            Albums
+            {albums.length > 0 && <span>{albums.length}</span>}
           </h2>
         </div>
         <button></button>
