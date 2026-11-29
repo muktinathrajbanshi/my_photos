@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import { DUMMY_ALBUMS_DATA } from "../assets/assets";
+import { FolderHeartIcon } from "lucide-react";
 
 const AlbumsPage = () => {
   const { openCreateAlbum } = useOutletContext() || {};
@@ -24,7 +25,7 @@ const AlbumsPage = () => {
     <div className="max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between pb-2 border-b border-slate-200/60">
         <div>
-          <h2>
+          <h2 className="text-2xl font-medium text-slate-900 tracking-tight flex items-center gap-2">
             <FolderHeartIcon className="size-6 text-red-600" />
             Albums
             {albums.length > 0 && (
