@@ -53,8 +53,8 @@ const AlbumsPage = () => {
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
           {/* Create New Album Card  */}
           <div>
-            <div>
-              <PlusIcon />
+            <div className="size-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center mb-4">
+              <PlusIcon className="size-6" />
             </div>
           </div>
         </div>
