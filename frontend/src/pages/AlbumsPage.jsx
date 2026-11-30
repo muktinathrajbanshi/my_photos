@@ -75,6 +75,13 @@ const AlbumsPage = () => {
                 : null;
 
             const photoCount = album.photos ? album.photos.length : 0;
+
+            return (
+              <div
+                key={album._id}
+                onClick={() => navigate(`/albums/${album._id}`)}
+              ></div>
+            );
           })}
         </div>
       )}
