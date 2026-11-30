@@ -38,11 +38,16 @@ const AlbumsPage = () => {
             Group your photos into beautiful stories
           </p>
         </div>
-        <button className="flex items-center gap-1.5 px-4 py-2 bg-red-600 hover:bg-red-700 text-white text-xs font-medium rounded-full transition cursor-pointer">
+        <button
+          className="flex items-center gap-1.5 px-4 py-2 bg-red-600 
+        hover:bg-red-700 text-white text-xs font-medium rounded-full 
+        transition cursor-pointer"
+        >
           <PlusIcon className="size-4" />
           <span>New Album</span>
         </button>
       </div>
+      {loading ? <Loading /> : <div></div>}
     </div>
   );
 };
