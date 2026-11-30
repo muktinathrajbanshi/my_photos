@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import { DUMMY_ALBUMS_DATA } from "../assets/assets";
 import { FolderHeartIcon, PlusIcon } from "lucide-react";
+import Loading from "../components/common/Loading";
 
 const AlbumsPage = () => {
   const { openCreateAlbum } = useOutletContext() || {};
@@ -52,7 +53,10 @@ const AlbumsPage = () => {
       ) : (
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
           {/* Create New Album Card  */}
-          <div>
+          <div
+            onClick={() => openCreateAlbum?.()}
+            className="album-card-create"
+          >
             <div className="size-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center mb-4">
               <PlusIcon className="size-6" />
             </div>
