@@ -69,6 +69,12 @@ const AlbumsPage = () => {
           {albums.map((album) => {
             const firstPhoto =
               album.photos && album.photos.length > 0 ? album.photos[0] : null;
+            const coverUrl =
+              firstPhoto && typeof firstPhoto === "object"
+                ? firstPhoto.thumbnailUrl || firstPhoto.url
+                : null;
+
+            const photoCount = album.photos ? album.photos.length : 0;
           })}
         </div>
       )}
