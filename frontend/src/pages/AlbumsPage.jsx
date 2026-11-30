@@ -81,7 +81,12 @@ const AlbumsPage = () => {
                 key={album._id}
                 onClick={() => navigate(`/albums/${album._id}`)}
                 className="group album-card"
-              ></div>
+              >
+                {/* Cover image  */}
+                <div className="aspect-4/3 w-full bg-slate-100 relative overflow-hidden">
+                  {coverUrl ? }
+                </div>
+              </div>
             );
           })}
         </div>
