@@ -56,6 +56,9 @@ const AlbumsPage = () => {
             <div className="size-12 rounded-2xl bg-red-50 text-red-600 flex items-center justify-center mb-4">
               <PlusIcon className="size-6" />
             </div>
+            <span className="text-sm text-slate-700 group-hover:text-red-600">
+              New Album
+            </span>
           </div>
         </div>
       )}
