@@ -80,6 +80,7 @@ const AlbumsPage = () => {
               <div
                 key={album._id}
                 onClick={() => navigate(`/albums/${album._id}`)}
+                className="group album-card"
               ></div>
             );
           })}
