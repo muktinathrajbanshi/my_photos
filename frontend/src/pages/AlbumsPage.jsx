@@ -64,6 +64,12 @@ const AlbumsPage = () => {
               New Album
             </span>
           </div>
+
+          {/* Album Cards  */}
+          {albums.map((album) => {
+            const firstPhoto =
+              album.photos && album.photos.length > 0 ? album.photos[0] : null;
+          })}
         </div>
       )}
     </div>
