@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import { DUMMY_ALBUMS_DATA } from "../assets/assets";
-import { FolderHeartIcon, PlusIcon } from "lucide-react";
+import { FolderHeartIcon, ImageIcon, PlusIcon } from "lucide-react";
 import Loading from "../components/common/Loading";
 
 const AlbumsPage = () => {
@@ -95,7 +95,12 @@ const AlbumsPage = () => {
                     <div
                       className="size-full flex flex-col items-center justify-center text-slate-300
                     bg-linear-to-br from-slate-100 to-slate-200/70"
-                    ></div>
+                    >
+                      <ImageIcon className="size-10 mb-1" />
+                      <span className="text-[11px] font-medium text-slate-400">
+                        No photos yet
+                      </span>
+                    </div>
                   )}
                 </div>
               </div>
