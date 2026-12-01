@@ -105,7 +105,14 @@ const AlbumsPage = () => {
                 </div>
 
                 {/* Content footer  */}
-                <div className="px-4 pb-3 py-2 flex items-center justify-between"></div>
+                <div className="px-4 pb-3 py-2 flex items-center justify-between">
+                  <div>
+                    <h4>{album.title}</h4>
+                  </div>
+
+                  {/* Action buttons on card hover  */}
+                  <div></div>
+                </div>
               </div>
             );
           })}
