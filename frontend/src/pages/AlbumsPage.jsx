@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useOutletContext } from "react-router-dom";
 import { DUMMY_ALBUMS_DATA } from "../assets/assets";
-import { FolderHeartIcon, ImageIcon, PlusIcon } from "lucide-react";
+import { FolderHeartIcon, ImageIcon, PlusIcon, Trash2Icon } from "lucide-react";
 import Loading from "../components/common/Loading";
 
 const AlbumsPage = () => {
@@ -116,7 +116,11 @@ const AlbumsPage = () => {
                   </div>
 
                   {/* Action buttons on card hover  */}
-                  <div></div>
+                  <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition">
+                    <button>
+                      <Trash2Icon className="size-3.5" />
+                    </button>
+                  </div>
                 </div>
               </div>
             );
