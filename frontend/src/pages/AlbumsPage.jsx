@@ -107,7 +107,9 @@ const AlbumsPage = () => {
                 {/* Content footer  */}
                 <div className="px-4 pb-3 py-2 flex items-center justify-between">
                   <div className="truncate pr-2">
-                    <h4>{album.title}</h4>
+                    <h4 className="text-slate-800 text-sm truncate group-hover:text-red-600 transition font-medium">
+                      {album.title}
+                    </h4>
                   </div>
 
                   {/* Action buttons on card hover  */}
