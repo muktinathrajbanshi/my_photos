@@ -106,7 +106,7 @@ const AlbumsPage = () => {
 
                 {/* Content footer  */}
                 <div className="px-4 pb-3 py-2 flex items-center justify-between">
-                  <div>
+                  <div className="truncate pr-2">
                     <h4>{album.title}</h4>
                   </div>
 
