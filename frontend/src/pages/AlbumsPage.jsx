@@ -103,6 +103,9 @@ const AlbumsPage = () => {
                     </div>
                   )}
                 </div>
+
+                {/* Content footer  */}
+                <div className="px-4 pb-3 py-2 flex items-center justify-between"></div>
               </div>
             );
           })}
