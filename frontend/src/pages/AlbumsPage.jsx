@@ -84,7 +84,11 @@ const AlbumsPage = () => {
               >
                 {/* Cover image  */}
                 <div className="aspect-4/3 w-full bg-slate-100 relative overflow-hidden">
-                  {coverUrl ? }
+                  {coverUrl ? (
+                    <img src={coverUrl} alt={album.title}/>
+                  ) : (
+
+                  )}
                 </div>
               </div>
             );
