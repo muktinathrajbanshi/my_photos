@@ -110,6 +110,9 @@ const AlbumsPage = () => {
                     <h4 className="text-slate-800 text-sm truncate group-hover:text-red-600 transition font-medium">
                       {album.title}
                     </h4>
+                    <p className="text-xs text-slate-400 mt-0.5">
+                      {photoCount} {photoCount === 1 ? "item" : "items"}
+                    </p>
                   </div>
 
                   {/* Action buttons on card hover  */}
