@@ -47,6 +47,9 @@ const AlbumDetailPage = () => {
     return <Loading />;
   }
 
+  if (!album) return null;
+
+  const existingPhotoIds = album.photos ? album.photos.map((p) => p._id) : [];
   return <div>AlbumDetailPage</div>;
 };
 
