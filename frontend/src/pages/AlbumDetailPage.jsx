@@ -50,7 +50,15 @@ const AlbumDetailPage = () => {
   if (!album) return null;
 
   const existingPhotoIds = album.photos ? album.photos.map((p) => p._id) : [];
-  return <div>AlbumDetailPage</div>;
+  return (
+    <div className="max-w-7xl mx-auto space-y-6">
+      {/* Navigation back  */}
+      <button>
+        <ArrorLeft className="size-3.5" />
+        <span>Back to Albums</span>
+      </button>
+    </div>
+  );
 };
 
 export default AlbumDetailPage;
