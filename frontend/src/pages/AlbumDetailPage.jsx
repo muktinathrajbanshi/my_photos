@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 
@@ -15,7 +15,16 @@ const AlbumDetailPage = () => {
   const fetchAlbum = async () => {
     setTimeout(() => {
       setAlbum(DUMMY_ALBUM_DETAIL);
+      setLoading(false);
     }, 500);
+  };
+
+  useEffect(() => {
+    fetchAlbum();
+  }, [id]);
+
+  const handleRemoveFromAlbum = async (photoId) => {
+    console.log(photoId);
   };
 
   return <div>AlbumDetailPage</div>;
