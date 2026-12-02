@@ -7,6 +7,8 @@ const AlbumDetailPage = () => {
 
   const [album, setAlbum] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [selectedIds, setSelectedIds] = useState([]);
+  const [activePhoto, setActivePhoto] = useState(null);
 
   return <div>AlbumDetailPage</div>;
 };
