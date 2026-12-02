@@ -117,7 +117,10 @@ const AlbumsPage = () => {
 
                   {/* Action buttons on card hover  */}
                   <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition">
-                    <button>
+                    <button
+                      className="p-1.5 hover:bg-rose-50 text-slate-400 hover:text-rose-600 rounded-lg
+                    transition cursor-pointer"
+                    >
                       <Trash2Icon className="size-3.5" />
                     </button>
                   </div>
