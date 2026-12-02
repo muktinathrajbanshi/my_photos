@@ -22,6 +22,10 @@ const AlbumsPage = () => {
     fetchAlbums();
   }, []);
 
+  const handleDeleteAlbum = async (e, id) => {
+    e.stopPropagation();
+  };
+
   return (
     <div className="max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between pb-2 border-b border-slate-200/60">
@@ -118,8 +122,9 @@ const AlbumsPage = () => {
                   {/* Action buttons on card hover  */}
                   <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition">
                     <button
+                      onClick={(e) => handleDeleteAlbum(e, album._id)}
                       className="p-1.5 hover:bg-rose-50 text-slate-400 hover:text-rose-600 rounded-lg
-                    transition cursor-pointer"
+                      transition cursor-pointer"
                       title="Delete album"
                     >
                       <Trash2Icon className="size-3.5" />
