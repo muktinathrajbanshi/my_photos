@@ -31,6 +31,11 @@ const AlbumDetailPage = () => {
     console.log(photoId);
   };
 
+  const handleDeleteAlbum = async (photoId) => {
+    if (!album) return;
+    if (!window.confirm("Are you sure you want to delete this album? Photos inside will remain safe in your library."))
+  };
+
   return <div>AlbumDetailPage</div>;
 };
 
