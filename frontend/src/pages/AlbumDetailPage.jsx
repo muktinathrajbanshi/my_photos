@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
+import Loading from "../components/common/Loading";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -33,8 +34,18 @@ const AlbumDetailPage = () => {
 
   const handleDeleteAlbum = async (photoId) => {
     if (!album) return;
-    if (!window.confirm("Are you sure you want to delete this album? Photos inside will remain safe in your library."))
+    if (
+      !window.confirm(
+        "Are you sure you want to delete this album? Photos inside will remain safe in your library.",
+      )
+    ) {
+      return;
+    }
   };
+
+  if (loading) {
+    return <Loading />;
+  }
 
   return <div>AlbumDetailPage</div>;
 };
