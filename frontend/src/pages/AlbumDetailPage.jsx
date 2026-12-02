@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
+import { ArrowLeft } from "lucide-react";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -57,7 +58,7 @@ const AlbumDetailPage = () => {
         onClick={() => navigate("/albums")}
         className="flex items-center gap-2"
       >
-        <ArrorLeft className="size-3.5" />
+        <ArrowLeft className="size-3.5" />
         <span>Back to Albums</span>
       </button>
     </div>
