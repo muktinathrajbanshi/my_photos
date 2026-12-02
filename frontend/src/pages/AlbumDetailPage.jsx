@@ -9,6 +9,7 @@ const AlbumDetailPage = () => {
   const [loading, setLoading] = useState(true);
   const [selectedIds, setSelectedIds] = useState([]);
   const [activePhoto, setActivePhoto] = useState(null);
+  const [isAddPhotosModalOpen, setIsAddPhotosModalOpen] = useState(false);
 
   return <div>AlbumDetailPage</div>;
 };
