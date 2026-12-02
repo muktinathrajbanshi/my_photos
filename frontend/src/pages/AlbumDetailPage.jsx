@@ -53,7 +53,10 @@ const AlbumDetailPage = () => {
   return (
     <div className="max-w-7xl mx-auto space-y-6">
       {/* Navigation back  */}
-      <button>
+      <button
+        onClick={() => navigate("/albums")}
+        className="flex items-center gap-2"
+      >
         <ArrorLeft className="size-3.5" />
         <span>Back to Albums</span>
       </button>
