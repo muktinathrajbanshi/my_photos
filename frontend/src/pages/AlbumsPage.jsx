@@ -120,6 +120,7 @@ const AlbumsPage = () => {
                     <button
                       className="p-1.5 hover:bg-rose-50 text-slate-400 hover:text-rose-600 rounded-lg
                     transition cursor-pointer"
+                      title="Delete album"
                     >
                       <Trash2Icon className="size-3.5" />
                     </button>
