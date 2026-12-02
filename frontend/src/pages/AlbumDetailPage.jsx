@@ -27,6 +27,10 @@ const AlbumDetailPage = () => {
     console.log(photoId);
   };
 
+  const toggleFavorite = async (photoId) => {
+    console.log(photoId);
+  };
+
   return <div>AlbumDetailPage</div>;
 };
 
