@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, Calendar } from "lucide-react";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -84,6 +84,11 @@ const AlbumDetailPage = () => {
             <span>
               {album.photos?.length || 0}{" "}
               {album.photos?.length === 1 ? "photo" : "photos"}
+              <span>.</span>
+              <span>
+                <Calendar className="size-3.5" />
+                Created {new Date(album.createdAt)}
+              </span>
             </span>
           </div>
         </div>
