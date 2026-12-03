@@ -95,7 +95,7 @@ const AlbumDetailPage = () => {
 
         {/* Right  */}
         <div className="flex items-center gap-2.5 shrink-0">
-          <button>
+          <button className="flex items-center gap-1.5 px-4 py-2.5 bg-red-50">
             <Plus className="size-4" />
             <span>Add Photos</span>
           </button>
