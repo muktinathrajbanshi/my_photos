@@ -74,6 +74,11 @@ const AlbumDetailPage = () => {
               {album.title}
             </h1>
           </div>
+          {album.description && (
+            <p className="text-sm text-slate-600 max-w-xl">
+              {album.description}
+            </p>
+          )}
         </div>
 
         {/* Right  */}
