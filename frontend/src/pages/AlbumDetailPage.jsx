@@ -61,6 +61,15 @@ const AlbumDetailPage = () => {
         <ArrowLeft className="size-3.5" />
         <span>Back to Albums</span>
       </button>
+
+      {/* Album Header  */}
+      <div>
+        {/* left  */}
+
+        {/* Right  */}
+      </div>
+
+      {/* Photos inside album  */}
     </div>
   );
 };
