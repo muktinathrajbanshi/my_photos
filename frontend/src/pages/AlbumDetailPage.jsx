@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
-import { ArrowLeft, Calendar, Plus } from "lucide-react";
+import { ArrowLeft, Calendar, Plus, Trash2Icon } from "lucide-react";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -102,6 +102,10 @@ const AlbumDetailPage = () => {
           >
             <Plus className="size-4" />
             <span>Add Photos</span>
+          </button>
+
+          <button>
+            <Trash2Icon className="size-4" />
           </button>
         </div>
       </div>
