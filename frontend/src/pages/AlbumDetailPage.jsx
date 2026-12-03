@@ -96,6 +96,7 @@ const AlbumDetailPage = () => {
         {/* Right  */}
         <div className="flex items-center gap-2.5 shrink-0">
           <button
+            onClick={() => setIsAddPhotosModalOpen(true)}
             className="flex items-center gap-1.5 px-4 py-2.5 bg-red-50 hover:bg-red-100
           text-red-700 text-xs font-medium rounded-full transition cursor-pointer"
           >
