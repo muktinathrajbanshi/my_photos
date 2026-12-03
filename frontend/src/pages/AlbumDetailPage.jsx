@@ -87,7 +87,7 @@ const AlbumDetailPage = () => {
               <span>.</span>
               <span>
                 <Calendar className="size-3.5" />
-                Created {new Date(album.createdAt)}
+                Created {new Date(album.createdAt).toLocaleDateString()}
               </span>
             </span>
           </div>
