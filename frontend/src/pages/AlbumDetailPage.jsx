@@ -68,6 +68,11 @@ const AlbumDetailPage = () => {
       flex flex-col md:flex-row md:items-center justify-between gap-6"
       >
         {/* left  */}
+        <div className="space-y-2">
+          <div>
+            <h1>{album.title}</h1>
+          </div>
+        </div>
 
         {/* Right  */}
       </div>
