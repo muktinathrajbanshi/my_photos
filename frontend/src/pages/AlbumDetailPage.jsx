@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
-import { ArrowLeft, Calendar } from "lucide-react";
+import { ArrowLeft, Calendar, Plus } from "lucide-react";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -82,18 +82,24 @@ const AlbumDetailPage = () => {
 
           <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 pt-1">
             <span>
-              {album.photos?.length || 0}{" "}
+              {album.photos?.length || 0}
               {album.photos?.length === 1 ? "photo" : "photos"}
-              <span>.</span>
-              <span>
-                <Calendar className="size-3.5" />
-                Created {new Date(album.createdAt).toLocaleDateString()}
-              </span>
+            </span>
+            <span>.</span>
+            <span className="flex items-center gap-1">
+              <Calendar className="size-3.5" />
+              Created {new Date(album.createdAt).toLocaleDateString()}
             </span>
           </div>
         </div>
 
         {/* Right  */}
+        <div className="flex items-center gap-2.5 shrink-0">
+          <button>
+            <Plus className="size-4" />
+            <span>Add Photos</span>
+          </button>
+        </div>
       </div>
 
       {/* Photos inside album  */}
