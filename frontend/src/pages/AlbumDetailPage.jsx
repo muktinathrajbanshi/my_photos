@@ -63,7 +63,7 @@ const AlbumDetailPage = () => {
       </button>
 
       {/* Album Header  */}
-      <div>
+      <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80">
         {/* left  */}
 
         {/* Right  */}
