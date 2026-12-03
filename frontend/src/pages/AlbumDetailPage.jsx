@@ -70,7 +70,9 @@ const AlbumDetailPage = () => {
         {/* left  */}
         <div className="space-y-2">
           <div>
-            <h1>{album.title}</h1>
+            <h1 className="text-2xl sm:text-3xl text-slate-900 tracking-tight">
+              {album.title}
+            </h1>
           </div>
         </div>
 
