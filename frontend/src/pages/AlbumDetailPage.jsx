@@ -79,6 +79,13 @@ const AlbumDetailPage = () => {
               {album.description}
             </p>
           )}
+
+          <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 pt-1">
+            <span>
+              {album.photos?.length || 0}{" "}
+              {album.photos?.length === 1 ? "photo" : "photos"}
+            </span>
+          </div>
         </div>
 
         {/* Right  */}
