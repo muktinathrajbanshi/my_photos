@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
-import { ArrowLeft, Calendar, Plus, Trash2Icon } from "lucide-react";
+import { ArrowLeft, Calendar, Plus, PlusIcon, Trash2Icon } from "lucide-react";
 import PhotoGrid from "../components/photos/PhotoGrid";
 
 const AlbumDetailPage = () => {
@@ -139,6 +139,10 @@ const AlbumDetailPage = () => {
         >
           <h3>Album is empty</h3>
           <p>Add photos from your existing library to populate this album</p>
+          <button className="mt-6 inline-flex items-center gap-2 px-6 py-2.5">
+            <PlusIcon className="size-4" />
+            <span>Photos to Album</span>
+          </button>
         </div>
       )}
     </div>
