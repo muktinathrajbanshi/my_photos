@@ -130,6 +130,7 @@ const AlbumDetailPage = () => {
           }
           onToggleFavorite={toggleFavorite}
           onSelectPhoto={(photo) => setActivePhoto(photo)}
+          onRemoveFromAlbum={handleRemoveFromAlbum}
         />
       ) : (
         <div></div>
