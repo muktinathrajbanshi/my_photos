@@ -4,6 +4,7 @@ import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
 import { ArrowLeft, Calendar, Plus, PlusIcon, Trash2Icon } from "lucide-react";
 import PhotoGrid from "../components/photos/PhotoGrid";
+import AddPhotosModal from "../components/albums/AddPhotosModal";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -149,6 +150,9 @@ const AlbumDetailPage = () => {
           </button>
         </div>
       )}
+
+      {/* Add Photos Modal  */}
+      <AddPhotosModal />
     </div>
   );
 };
