@@ -117,7 +117,15 @@ const AlbumDetailPage = () => {
       </div>
 
       {/* Photos inside album  */}
-      {album.photos && album.photos.length > 0 ? <PhotoGrid /> : <div></div>}
+      {album.photos && album.photos.length > 0 ? (
+        <PhotoGrid
+          photos={album.photos}
+          selectedIds={selectedIds}
+          onToggleSelect={(photoId) => setSelectedIds()}
+        />
+      ) : (
+        <div></div>
+      )}
     </div>
   );
 };
