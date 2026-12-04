@@ -140,6 +140,7 @@ const AlbumDetailPage = () => {
           <h3>Album is empty</h3>
           <p>Add photos from your existing library to populate this album</p>
           <button
+            onClick={() => setIsAddPhotosModalOpen(true)}
             className="mt-6 inline-flex items-center gap-2 px-6 py-2.5 bg-red-600 hover:bg-red-700
           text-white text-xs font-medium rounded-full transition cursor-pointer"
           >
