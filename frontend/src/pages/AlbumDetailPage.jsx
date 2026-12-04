@@ -133,7 +133,10 @@ const AlbumDetailPage = () => {
           onRemoveFromAlbum={handleRemoveFromAlbum}
         />
       ) : (
-        <div></div>
+        <div
+          className="text-center py-20 px-4 bg-white rounded-3xl border border-slate-200/80
+        max-w-lg mx-auto"
+        ></div>
       )}
     </div>
   );
