@@ -152,7 +152,12 @@ const AlbumDetailPage = () => {
       )}
 
       {/* Add Photos Modal  */}
-      <AddPhotosModal />
+      <AddPhotosModal
+        isOpen={isAddPhotosModalOpen}
+        albumId={album._id}
+        existingPhotoIds={existingPhotoIds}
+        onClose={() => setIsAddPhotosModalOpen(false)}
+      />
     </div>
   );
 };
