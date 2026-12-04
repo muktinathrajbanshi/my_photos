@@ -104,7 +104,7 @@ const AlbumDetailPage = () => {
             <span>Add Photos</span>
           </button>
 
-          <button>
+          <button className="p-2.5 hover:bg-rose-50 text-slate-400 hover:text-rose-600">
             <Trash2Icon className="size-4" />
           </button>
         </div>
