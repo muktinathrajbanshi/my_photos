@@ -3,6 +3,7 @@ import { useNavigate, useParams } from "react-router-dom";
 import { DUMMY_ALBUM_DETAIL } from "../assets/assets";
 import Loading from "../components/common/Loading";
 import { ArrowLeft, Calendar, Plus, Trash2Icon } from "lucide-react";
+import PhotoGrid from "../components/photos/PhotoGrid";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -105,8 +106,10 @@ const AlbumDetailPage = () => {
           </button>
 
           <button
+            onClick={handleDeleteAlbum}
             className="p-2.5 hover:bg-rose-50 text-slate-400 hover:text-rose-600 rounded-full
-          transition cursor-pointer"
+            transition cursor-pointer"
+            title="Delete Album"
           >
             <Trash2Icon className="size-4" />
           </button>
@@ -114,6 +117,7 @@ const AlbumDetailPage = () => {
       </div>
 
       {/* Photos inside album  */}
+      {album.photos && album.photos.length > 0 ? <PhotoGrid /> : <div></div>}
     </div>
   );
 };
