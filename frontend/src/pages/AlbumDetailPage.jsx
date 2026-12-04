@@ -121,7 +121,13 @@ const AlbumDetailPage = () => {
         <PhotoGrid
           photos={album.photos}
           selectedIds={selectedIds}
-          onToggleSelect={(photoId) => setSelectedIds()}
+          onToggleSelect={(photoId) =>
+            setSelectedIds((prev) =>
+              prev.includes(photoId)
+                ? prev.filter((i) => i !== photoId)
+                : [...prev, photoId],
+            )
+          }
         />
       ) : (
         <div></div>
