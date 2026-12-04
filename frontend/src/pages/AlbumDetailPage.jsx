@@ -128,6 +128,8 @@ const AlbumDetailPage = () => {
                 : [...prev, photoId],
             )
           }
+          onToggleFavorite={toggleFavorite}
+          onSelectPhoto={(photo) => setActivePhoto(photo)}
         />
       ) : (
         <div></div>
