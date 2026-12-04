@@ -136,7 +136,10 @@ const AlbumDetailPage = () => {
         <div
           className="text-center py-20 px-4 bg-white rounded-3xl border border-slate-200/80
         max-w-lg mx-auto"
-        ></div>
+        >
+          <h3>Album is empty</h3>
+          <p>Add photos from your existing library to populate this album</p>
+        </div>
       )}
     </div>
   );
