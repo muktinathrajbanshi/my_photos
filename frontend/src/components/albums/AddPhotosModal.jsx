@@ -9,7 +9,17 @@ const AddPhotosModal = ({
 }) => {
   return (
     <div className="modal-backdrop">
-      <div className="modal-box-xl"></div>
+      <div className="modal-box-xl">
+        {/* Header  */}
+        <div>
+          <div>
+            <h3 className="font-medium text-slate-800 text-base">
+              Add Photos to Album
+            </h3>
+          </div>
+          <button></button>
+        </div>
+      </div>
     </div>
   );
 };
