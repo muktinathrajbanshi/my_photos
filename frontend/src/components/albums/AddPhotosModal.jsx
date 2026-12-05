@@ -10,6 +10,8 @@ const AddPhotosModal = ({
 }) => {
   const [availablePhotos, setAvailablePhotos] = useState([]);
   const [selectedIds, setSelectedIds] = useState([]);
+  const [loading, setLoading] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
 
   if (!isOpen) return null;
 
