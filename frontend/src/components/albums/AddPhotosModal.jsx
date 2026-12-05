@@ -12,7 +12,7 @@ const AddPhotosModal = ({
       <div className="modal-box-xl">
         {/* Header  */}
         <div>
-          <div>
+          <div className="flex items-center gap-2.5">
             <h3 className="font-medium text-slate-800 text-base">
               Add Photos to Album
             </h3>
