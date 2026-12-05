@@ -1,6 +1,7 @@
 import { XIcon } from "lucide-react";
 import React, { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../../assets/assets";
+import Loading from "../common/Loading";
 
 const AddPhotosModal = ({
   isOpen,
@@ -52,6 +53,12 @@ const AddPhotosModal = ({
           >
             <XIcon className="size-4" />
           </button>
+        </div>
+
+        <div className="p-6 overflow-y-auto flex-1">
+          {loading ? (
+            <Loading />
+          )}
         </div>
       </div>
     </div>
