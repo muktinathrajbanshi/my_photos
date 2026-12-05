@@ -32,6 +32,10 @@ const AddPhotosModal = ({
     );
   };
 
+  const handleAdd = async () => {
+    console.log(selectedIds);
+  };
+
   return (
     <div className="modal-backdrop">
       <div className="modal-box-xl">
