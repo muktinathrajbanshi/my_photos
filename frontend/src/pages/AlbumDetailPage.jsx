@@ -157,6 +157,9 @@ const AlbumDetailPage = () => {
         albumId={album._id}
         existingPhotoIds={existingPhotoIds}
         onClose={() => setIsAddPhotosModalOpen(false)}
+        onPhotosAdded={(updatedAlbum) => {
+          setAlbum(updatedAlbum);
+        }}
       />
     </div>
   );
