@@ -19,6 +19,8 @@ const AddPhotosModal = ({
       const fetchLibrary = async () => {
         setAvailablePhotos(DUMMY_MEDIA);
       };
+      fetchLibrary();
+      setSelectedIds([]);
     }
   }, [isOpen, existingPhotoIds]);
 
