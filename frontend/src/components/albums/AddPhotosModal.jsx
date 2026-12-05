@@ -1,5 +1,6 @@
 import { XIcon } from "lucide-react";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { DUMMY_MEDIA } from "../../assets/assets";
 
 const AddPhotosModal = ({
   isOpen,
@@ -12,6 +13,14 @@ const AddPhotosModal = ({
   const [selectedIds, setSelectedIds] = useState([]);
   const [loading, setLoading] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      const fetchLibrary = async () => {
+        setAvailablePhotos(DUMMY_MEDIA);
+      };
+    }
+  }, [isOpen, existingPhotoIds]);
 
   if (!isOpen) return null;
 
