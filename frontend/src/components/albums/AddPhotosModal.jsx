@@ -26,6 +26,12 @@ const AddPhotosModal = ({
 
   if (!isOpen) return null;
 
+  const toggleSelect = (id) => {
+    setSelectedIds((prev) =>
+      prev.includes(id) ? prev.filter((p) => p !== id) : [...prev, id],
+    );
+  };
+
   return (
     <div className="modal-backdrop">
       <div className="modal-box-xl">
