@@ -57,7 +57,11 @@ const AddPhotosModal = ({
 
         <div className="p-6 overflow-y-auto flex-1">
           {loading ? (
-            <Loading />
+            <Loading className="py-16" size="sm" />
+          ) : availablePhotos.length === 0 ? (
+            <div></div>
+          ) : (
+            <div></div>
           )}
         </div>
       </div>
