@@ -1,3 +1,4 @@
+import { XIcon } from "lucide-react";
 import React from "react";
 
 const AddPhotosModal = ({
@@ -17,7 +18,9 @@ const AddPhotosModal = ({
               Add Photos to Album
             </h3>
           </div>
-          <button></button>
+          <button className="p-1.5 hover:bg-slate-100 text-slate-400 hover:text-slate-600 rounded-full transition cursor-pointer">
+            <XIcon className="size-4" />
+          </button>
         </div>
       </div>
     </div>
