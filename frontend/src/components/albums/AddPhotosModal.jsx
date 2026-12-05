@@ -1,5 +1,5 @@
 import { XIcon } from "lucide-react";
-import React from "react";
+import React, { useState } from "react";
 
 const AddPhotosModal = ({
   isOpen,
@@ -8,6 +8,9 @@ const AddPhotosModal = ({
   onClose,
   onPhotosAdded,
 }) => {
+  const [availablePhotos, setAvailablePhotos] = useState([]);
+  const [selectedIds, setSelectedIds] = useState([]);
+
   if (!isOpen) return null;
 
   return (
