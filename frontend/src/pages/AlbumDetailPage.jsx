@@ -5,6 +5,7 @@ import Loading from "../components/common/Loading";
 import { ArrowLeft, Calendar, Plus, PlusIcon, Trash2Icon } from "lucide-react";
 import PhotoGrid from "../components/photos/PhotoGrid";
 import AddPhotosModal from "../components/albums/AddPhotosModal";
+import { PhotoLightbox } from "../components/photos/PhotoLightbox";
 
 const AlbumDetailPage = () => {
   const { id } = useParams();
@@ -150,6 +151,14 @@ const AlbumDetailPage = () => {
           </button>
         </div>
       )}
+
+      {/* Lightbox for preview  */}
+      <PhotoLightbox
+        photos={album.photos || []}
+        currentPhoto={activePhoto}
+        onClose={() => setActivePhoto(null)}
+        onToggleFavorite={toggleFavorite}
+      />
 
       {/* Add Photos Modal  */}
       <AddPhotosModal
