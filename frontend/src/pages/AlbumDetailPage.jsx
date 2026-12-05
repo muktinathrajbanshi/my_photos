@@ -158,6 +158,7 @@ const AlbumDetailPage = () => {
         currentPhoto={activePhoto}
         onClose={() => setActivePhoto(null)}
         onToggleFavorite={toggleFavorite}
+        onTrashPhoto={(photoId) => handleRemoveFromAlbum(photoId)}
       />
 
       {/* Add Photos Modal  */}
