@@ -7,7 +7,11 @@ const AddPhotosModal = ({
   onClose,
   onPhotosAdded,
 }) => {
-  return <div></div>;
+  return (
+    <div className="modal-backdrop">
+      <div className="modal-box-xl"></div>
+    </div>
+  );
 };
 
 export default AddPhotosModal;
