@@ -8,17 +8,22 @@ const AddPhotosModal = ({
   onClose,
   onPhotosAdded,
 }) => {
+  if (!isOpen) return null;
+
   return (
     <div className="modal-backdrop">
       <div className="modal-box-xl">
         {/* Header  */}
-        <div>
+        <div className="modal-header">
           <div className="flex items-center gap-2.5">
             <h3 className="font-medium text-slate-800 text-base">
               Add Photos to Album
             </h3>
           </div>
-          <button className="p-1.5 hover:bg-slate-100 text-slate-400 hover:text-slate-600 rounded-full transition cursor-pointer">
+          <button
+            onClick={onClose}
+            className="p-1.5 hover:bg-slate-100 text-slate-400 hover:text-slate-600 rounded-full transition cursor-pointer"
+          >
             <XIcon className="size-4" />
           </button>
         </div>
