@@ -72,6 +72,12 @@ const AddPhotosModal = ({
             <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
               {availablePhotos.map((photo) => {
                 const isSelected = selectedIds.includes(photo._id);
+                const isVideo =
+                  photo.mediaType === "video" ||
+                  photo.format === "mp4" ||
+                  photo.format === "mov" ||
+                  photo.format === "webm" ||
+                  photo.url?.endsWith(".mp4");
               })}
             </div>
           )}
