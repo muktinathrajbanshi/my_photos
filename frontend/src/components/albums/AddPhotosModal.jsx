@@ -80,7 +80,11 @@ const AddPhotosModal = ({
                   photo.url?.endsWith(".mp4");
 
                 return (
-                  <div>
+                  <div
+                    key={photo._id}
+                    onClick={() => toggleSelect(photo._id)}
+                    className={`relative aspect-square rounded-2xl overflow-hidden cursor-pointer border-2 transition-all group`}
+                  >
                     <img
                       src={photo.thumbnailUrl || photo.url}
                       alt={photo.title}
