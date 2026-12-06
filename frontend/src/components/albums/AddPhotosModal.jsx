@@ -1,4 +1,4 @@
-import { PlayIcon, XIcon } from "lucide-react";
+import { CheckIcon, PlayIcon, XIcon } from "lucide-react";
 import React, { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../../assets/assets";
 import Loading from "../common/Loading";
@@ -101,6 +101,9 @@ const AddPhotosModal = ({
                         <span>Video</span>
                       </div>
                     )}
+                    <div className={`absolute top-2 right-2 size-6 rounded-full flex items-center justify-center transition-all`}
+                      <CheckIcon className="size-3.5 stroke-3" />
+                    </div>
                   </div>
                 );
               })}
