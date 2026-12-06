@@ -59,7 +59,15 @@ const AddPhotosModal = ({
           {loading ? (
             <Loading className="py-16" size="sm" />
           ) : availablePhotos.length === 0 ? (
-            <div className="text-center py-16 text-slate-400 space-y-2"></div>
+            <div className="text-center py-16 text-slate-400 space-y-2">
+              <p className="font-medium text-sm text-slate-600">
+                No additional photos available
+              </p>
+              <p>
+                All your photos are already in this album, or upload more photos
+                first.
+              </p>
+            </div>
           ) : (
             <div></div>
           )}
