@@ -115,7 +115,14 @@ const AddPhotosModal = ({
         </div>
 
         {/* Footer  */}
-        <div className="modal-footer justify-between"></div>
+        <div className="modal-footer justify-between">
+          <span>{selectedIds.length} item(s) selected</span>
+          <div>
+            <button button={onClose} className="btn-secondary">
+              Cancel
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   );
