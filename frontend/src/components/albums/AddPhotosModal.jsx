@@ -59,7 +59,7 @@ const AddPhotosModal = ({
           {loading ? (
             <Loading className="py-16" size="sm" />
           ) : availablePhotos.length === 0 ? (
-            <div></div>
+            <div className="text-center py-16 text-slate-400 space-y-2"></div>
           ) : (
             <div></div>
           )}
