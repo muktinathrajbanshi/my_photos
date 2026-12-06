@@ -78,6 +78,16 @@ const AddPhotosModal = ({
                   photo.format === "mov" ||
                   photo.format === "webm" ||
                   photo.url?.endsWith(".mp4");
+
+                return (
+                  <div>
+                    <img
+                      src={photo.thumbnailUrl || photo.url}
+                      alt={photo.title}
+                      className="size-full object-cover"
+                    />
+                  </div>
+                );
               })}
             </div>
           )}
