@@ -88,7 +88,10 @@ const AddPhotosModal = ({
                     />
 
                     {isVideo && (
-                      <div className="absolute bottom-2 left-2 flex items-center gap-1 px-1.5 py-0.5 bg-black/70">
+                      <div
+                        className="absolute bottom-2 left-2 flex items-center gap-1 px-1.5 py-0.5 bg-black/70
+                      backdrop-blur-xs text-white rounded text-[10px] font-medium pointer-events-none"
+                      >
                         <PlayIcon className="size-2.5 fill-white" />
                       </div>
                     )}
