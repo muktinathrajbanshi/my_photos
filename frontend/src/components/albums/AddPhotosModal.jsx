@@ -98,6 +98,7 @@ const AddPhotosModal = ({
                       backdrop-blur-xs text-white rounded text-[10px] font-medium pointer-events-none"
                       >
                         <PlayIcon className="size-2.5 fill-white" />
+                        <span>Video</span>
                       </div>
                     )}
                   </div>
