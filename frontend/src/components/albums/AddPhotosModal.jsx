@@ -63,13 +63,15 @@ const AddPhotosModal = ({
               <p className="font-medium text-sm text-slate-600">
                 No additional photos available
               </p>
-              <p>
+              <p className="text-xs">
                 All your photos are already in this album, or upload more photos
                 first.
               </p>
             </div>
           ) : (
-            <div></div>
+            <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
+              {availablePhotos.map(() => {})}
+            </div>
           )}
         </div>
       </div>
