@@ -70,7 +70,9 @@ const AddPhotosModal = ({
             </div>
           ) : (
             <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
-              {availablePhotos.map(() => {})}
+              {availablePhotos.map((photo) => {
+                const isSelected = selectedIds.includes(photo._id);
+              })}
             </div>
           )}
         </div>
