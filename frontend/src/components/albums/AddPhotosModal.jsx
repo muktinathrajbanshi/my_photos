@@ -83,7 +83,8 @@ const AddPhotosModal = ({
                   <div
                     key={photo._id}
                     onClick={() => toggleSelect(photo._id)}
-                    className={`relative aspect-square rounded-2xl overflow-hidden cursor-pointer border-2 transition-all group`}
+                    className={`relative aspect-square rounded-2xl overflow-hidden cursor-pointer border-2 transition-all group 
+                    ${isSelected ? "border-red-600" : "border-transparent hover:border-slate-300"}`}
                   >
                     <img
                       src={photo.thumbnailUrl || photo.url}
