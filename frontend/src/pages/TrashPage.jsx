@@ -14,7 +14,11 @@ const TrashPage = () => {
 
   useEffect(() => {}, [fetchTrash()]);
 
-  return <div>TrashPage</div>;
+  return (
+    <div className="max-w-7xl mx-auto space-y-6">
+      <div></div>
+    </div>
+  );
 };
 
 export default TrashPage;
