@@ -12,7 +12,7 @@ const TrashPage = () => {
     }, 1000);
   };
 
-  useEffect(() => {}, []);
+  useEffect(() => {}, [fetchTrash()]);
 
   return <div>TrashPage</div>;
 };
