@@ -1,10 +1,10 @@
+import { useState } from "react";
 
 const TrashPage = () => {
-  return (
-    <div>
-      TrashPage
-    </div>
-  )
-}
+  const [photos, setPhotos] = useState([]);
+  const [loading, setLoading] = useState(true);
 
-export default TrashPage
+  return <div>TrashPage</div>;
+};
+
+export default TrashPage;
