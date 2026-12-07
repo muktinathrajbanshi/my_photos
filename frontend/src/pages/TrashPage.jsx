@@ -18,7 +18,11 @@ const TrashPage = () => {
     <div className="max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between pb-2 border-b border-slate-200/60">
         <div></div>
-        {photos.length}
+        {photos.length > 0 && (
+          <button>
+            <span>Clear Trash</span>
+          </button>
+        )}
       </div>
     </div>
   );
