@@ -121,7 +121,7 @@ const AddPhotosModal = ({
             <button button={onClose} className="btn-secondary">
               Cancel
             </button>
-            <button>
+            <button className="btn-primary">
               {submitting ? (
                 <Loading inline="xs" />
               ) : (
