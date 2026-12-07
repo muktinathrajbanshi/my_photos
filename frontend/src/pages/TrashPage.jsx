@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../assets/assets";
 
 const TrashPage = () => {
@@ -11,6 +11,8 @@ const TrashPage = () => {
       setLoading(false);
     }, 1000);
   };
+
+  useEffect(() => {}, []);
 
   return <div>TrashPage</div>;
 };
