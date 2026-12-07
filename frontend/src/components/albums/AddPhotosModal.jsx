@@ -122,7 +122,11 @@ const AddPhotosModal = ({
               Cancel
             </button>
             <button>
-              {submitting ? <Loading inline="xs" />}
+              {submitting ? (
+                <Loading inline="xs" />
+              ) : (
+                `Add Selected (${selectedIds.length})`
+              )}
             </button>
           </div>
         </div>
