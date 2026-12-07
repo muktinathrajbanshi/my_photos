@@ -33,7 +33,6 @@ const Loading = ({
       </div>
     );
   }
-
   return (
     <div className={`flex items-center justify-center ${className || "py-24"}`}>
       <Loader2Icon
