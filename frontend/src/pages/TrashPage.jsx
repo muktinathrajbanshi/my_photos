@@ -1,8 +1,15 @@
 import { useState } from "react";
+import { DUMMY_MEDIA } from "../assets/assets";
 
 const TrashPage = () => {
   const [photos, setPhotos] = useState([]);
   const [loading, setLoading] = useState(true);
+
+  const fetchTrash = async () => {
+    setTimeout(() => {
+      setPhotos(DUMMY_MEDIA);
+    }, 1000);
+  };
 
   return <div>TrashPage</div>;
 };
