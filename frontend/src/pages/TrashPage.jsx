@@ -8,6 +8,7 @@ const TrashPage = () => {
   const fetchTrash = async () => {
     setTimeout(() => {
       setPhotos(DUMMY_MEDIA);
+      setLoading(false);
     }, 1000);
   };
 
