@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../assets/assets";
-import { Trash2Icon } from "lucide-react";
+import { MopIcon, Trash2Icon } from "lucide-react";
 
 const TrashPage = () => {
   const [photos, setPhotos] = useState([]);
@@ -34,6 +34,7 @@ const TrashPage = () => {
         </div>
         {photos.length > 0 && (
           <button>
+            <MopIcon className="size-4 mr-2" />
             <span>Clear Trash</span>
           </button>
         )}
