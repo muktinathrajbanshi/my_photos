@@ -60,7 +60,16 @@ const TrashPage = () => {
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4"></div>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
+          {photos.map((photo) => {
+            const isVideo =
+              photo.mediaType === "video" ||
+              photo.format === "mp4" ||
+              photo.format === "mov" ||
+              photo.format === "webm" ||
+              photo.url.endsWith(".mp4");
+          })}
+        </div>
       )}
     </div>
   );
