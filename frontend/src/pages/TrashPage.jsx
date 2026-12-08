@@ -49,7 +49,17 @@ const TrashPage = () => {
         )}
       </div>
 
-      {loading ? <Loading /> : photos.length === 0(<div></div>)}
+      {loading ? (
+        <Loading />
+      ) : photos.length === 0 (
+        <div className="empty-state-card">
+          <h3>Trash is empty</h3>
+        </div>
+      ) : (
+        <div>
+
+        </div>
+      )}
     </div>
   );
 };
