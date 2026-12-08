@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../assets/assets";
 import { MopIcon, Trash2Icon } from "lucide-react";
+import Loading from "../components/common/Loading";
 
 const TrashPage = () => {
   const [photos, setPhotos] = useState([]);
@@ -47,6 +48,8 @@ const TrashPage = () => {
           </button>
         )}
       </div>
+
+      {loading ? <Loading /> : photos.length === 0(<div></div>)}
     </div>
   );
 };
