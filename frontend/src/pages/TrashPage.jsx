@@ -51,15 +51,16 @@ const TrashPage = () => {
 
       {loading ? (
         <Loading />
-      ) : photos.length === 0 (
+      ) : photos.length === 0 ? (
         <div className="empty-state-card">
-          <h3>Trash is empty</h3>
-          <p>Deleted photos and videos will be safely stored here before permanent removal.</p>
+          <h3 className="text-lg font-medium text-slate-800">Trash is empty</h3>
+          <p>
+            Deleted photos and videos will be safely stored here before
+            permanent removal.
+          </p>
         </div>
       ) : (
-        <div>
-
-        </div>
+        <div></div>
       )}
     </div>
   );
