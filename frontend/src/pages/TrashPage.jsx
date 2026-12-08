@@ -28,6 +28,9 @@ const TrashPage = () => {
               </span>
             )}
           </h2>
+          <p className="text-xs text-slate-500 mt-0.5">
+            Items in trash can be restored or permanently removed
+          </p>
         </div>
         {photos.length > 0 && (
           <button>
