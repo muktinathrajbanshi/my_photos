@@ -54,6 +54,7 @@ const TrashPage = () => {
       ) : photos.length === 0 (
         <div className="empty-state-card">
           <h3>Trash is empty</h3>
+          <p>Deleted photos and videos will be safely stored here before permanent removal.</p>
         </div>
       ) : (
         <div>
