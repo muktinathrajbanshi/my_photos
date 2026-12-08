@@ -68,6 +68,8 @@ const TrashPage = () => {
               photo.format === "mov" ||
               photo.format === "webm" ||
               photo.url.endsWith(".mp4");
+
+            return <div key={photo._id} className=""></div>;
           })}
         </div>
       )}
