@@ -75,7 +75,7 @@ const TrashPage = () => {
                 className="group relative rounded-2xl overflow-hidden bg-white
                 border border-slate-200 flex flex-col"
               >
-                <div>
+                <div className="aspect-square relative overflow-hidden bg-slate-100">
                   <img
                     src={photo.thumbnailUrl || photo.url}
                     alt={photo.title}
