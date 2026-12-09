@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../assets/assets";
-import { MopIcon, Trash2Icon } from "lucide-react";
+import { MopIcon, PlayIcon, Trash2Icon } from "lucide-react";
 import Loading from "../components/common/Loading";
 
 const TrashPage = () => {
@@ -86,7 +86,9 @@ const TrashPage = () => {
                       className="absolute bottom-2 right-2 flex items-center gap-1 px-1.5
                     py-0.5 bg-black/70 backdrop-blur-xs text-white rounded text-[10px]
                     font-medium pointer-events-none"
-                    ></div>
+                    >
+                      <PlayIcon className="size-2.5 fill-white" />
+                    </div>
                   )}
                 </div>
               </div>
