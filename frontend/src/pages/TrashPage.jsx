@@ -69,7 +69,13 @@ const TrashPage = () => {
               photo.format === "webm" ||
               photo.url.endsWith(".mp4");
 
-            return <div key={photo._id} className=""></div>;
+            return (
+              <div
+                key={photo._id}
+                className="group relative rounded-2xl overflow-hidden bg-white
+                border border-slate-200 flex flex-col"
+              ></div>
+            );
           })}
         </div>
       )}
