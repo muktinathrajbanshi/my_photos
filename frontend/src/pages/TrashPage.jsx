@@ -103,6 +103,13 @@ const TrashPage = () => {
                     >
                       <RotateCcwIcon className="size-3.5" />
                     </button>
+
+                    <button
+                      className="p-1.5 hover:bg-rose-50 text-rose-600 rounded-lg transition cursor-pointer"
+                      title="Delete permanently"
+                    >
+                      <Trash2Icon className="size-3.5" />
+                    </button>
                   </div>
                 </div>
               </div>
