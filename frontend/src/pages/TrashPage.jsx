@@ -92,7 +92,7 @@ const TrashPage = () => {
                     </div>
                   )}
                 </div>
-                <div className="p-2.5 flex items-center"></div>
+                <div className="p-2.5 flex items-center justify-between bg-white border-t border-slate-100"></div>
               </div>
             );
           })}
