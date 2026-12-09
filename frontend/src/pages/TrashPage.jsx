@@ -88,6 +88,7 @@ const TrashPage = () => {
                     font-medium pointer-events-none"
                     >
                       <PlayIcon className="size-2.5 fill-white" />
+                      <span>video</span>
                     </div>
                   )}
                 </div>
