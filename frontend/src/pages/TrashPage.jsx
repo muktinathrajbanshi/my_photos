@@ -81,6 +81,12 @@ const TrashPage = () => {
                     alt={photo.title}
                     className="size-full object-cover"
                   />
+                  {isVideo && (
+                    <div
+                      className="absolute bottom-2 right-2 flex items-center gap-1 px-1.5
+                    py-0.5 bg-black/70 backdrop-blur-xs"
+                    ></div>
+                  )}
                 </div>
               </div>
             );
