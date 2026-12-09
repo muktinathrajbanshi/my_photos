@@ -92,6 +92,7 @@ const TrashPage = () => {
                     </div>
                   )}
                 </div>
+                <div className="p-2.5 flex items-center"></div>
               </div>
             );
           })}
