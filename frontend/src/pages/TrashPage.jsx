@@ -98,7 +98,7 @@ const TrashPage = () => {
                   </span>
                   <div className="flex items-center gap-1 shrink-0">
                     <button>
-                      <RotateCcwIcon />
+                      <RotateCcwIcon className="size-3.5" />
                     </button>
                   </div>
                 </div>
