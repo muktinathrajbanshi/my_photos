@@ -79,6 +79,7 @@ const TrashPage = () => {
                   <img
                     src={photo.thumbnailUrl || photo.url}
                     alt={photo.title}
+                    className="size-full object-cover"
                   />
                 </div>
               </div>
