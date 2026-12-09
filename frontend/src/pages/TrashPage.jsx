@@ -74,7 +74,14 @@ const TrashPage = () => {
                 key={photo._id}
                 className="group relative rounded-2xl overflow-hidden bg-white
                 border border-slate-200 flex flex-col"
-              ></div>
+              >
+                <div>
+                  <img
+                    src={photo.thumbnailUrl || photo.url}
+                    alt={photo.title}
+                  />
+                </div>
+              </div>
             );
           })}
         </div>
