@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { DUMMY_MEDIA } from "../assets/assets";
-import { MopIcon, PlayIcon, Trash2Icon } from "lucide-react";
+import { MopIcon, PlayIcon, RotateCcwIcon, Trash2Icon } from "lucide-react";
 import Loading from "../components/common/Loading";
 
 const TrashPage = () => {
@@ -96,6 +96,11 @@ const TrashPage = () => {
                   <span className="text-xs font-medium text-slate-700 truncate pr-2">
                     {photo.title}
                   </span>
+                  <div className="flex items-center gap-1 shrink-0">
+                    <button>
+                      <RotateCcwIcon />
+                    </button>
+                  </div>
                 </div>
               </div>
             );
