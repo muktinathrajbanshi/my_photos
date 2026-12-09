@@ -92,7 +92,11 @@ const TrashPage = () => {
                     </div>
                   )}
                 </div>
-                <div className="p-2.5 flex items-center justify-between bg-white border-t border-slate-100"></div>
+                <div className="p-2.5 flex items-center justify-between bg-white border-t border-slate-100">
+                  <span className="text-xs font-medium text-slate-700 truncate pr-2">
+                    {photo.title}
+                  </span>
+                </div>
               </div>
             );
           })}
