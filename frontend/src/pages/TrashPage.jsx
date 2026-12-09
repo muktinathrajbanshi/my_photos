@@ -97,7 +97,7 @@ const TrashPage = () => {
                     {photo.title}
                   </span>
                   <div className="flex items-center gap-1 shrink-0">
-                    <button>
+                    <button className="p-1.5 hover:bg-orange-50 text-orange-600 rounded-lg transition cursor-pointer">
                       <RotateCcwIcon className="size-3.5" />
                     </button>
                   </div>
