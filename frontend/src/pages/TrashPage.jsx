@@ -114,6 +114,7 @@ const TrashPage = () => {
                     </button>
 
                     <button
+                      onClick={() => handleDeletePermanent(photo._id)}
                       className="p-1.5 hover:bg-rose-50 text-rose-600 rounded-lg transition cursor-pointer"
                       title="Delete permanently"
                     >
