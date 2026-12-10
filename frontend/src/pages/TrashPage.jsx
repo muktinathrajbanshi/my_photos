@@ -106,6 +106,7 @@ const TrashPage = () => {
                   </span>
                   <div className="flex items-center gap-1 shrink-0">
                     <button
+                      onClick={() => handleRestore(photo._id)}
                       className="p-1.5 hover:bg-orange-50 text-orange-600 rounded-lg transition cursor-pointer"
                       title="Restore to library"
                     >
