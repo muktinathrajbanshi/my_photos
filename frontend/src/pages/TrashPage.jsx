@@ -24,6 +24,10 @@ const TrashPage = () => {
     console.log(id);
   };
 
+  const handleDeletePermanent = async () => {
+    console.log("Handle empty trash");
+  };
+
   return (
     <div className="max-w-7xl mx-auto space-y-6">
       <div className="flex items-center justify-between pb-2 border-b border-slate-200/60">
