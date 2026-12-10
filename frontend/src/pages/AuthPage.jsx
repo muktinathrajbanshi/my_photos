@@ -16,7 +16,7 @@ const Input = ({
     <input
       type={type}
       value={value}
-      onChange={(e) => onchange(e.target.value)}
+      onChange={(e) => onChange(e.target.value)}
       placeholder={placeholder}
       required={required}
       className="auth-input"
