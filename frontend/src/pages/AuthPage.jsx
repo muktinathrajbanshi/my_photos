@@ -112,7 +112,7 @@ const AuthPage = () => {
                 label="Full Name"
                 value={form.name}
                 placeholder="Enter your name"
-                onchange={(v) => update("name", v)}
+                onChange={(v) => update("name", v)}
               />
             )}
 
@@ -122,7 +122,7 @@ const AuthPage = () => {
               type="email"
               value={form.email}
               placeholder="Enter your email"
-              onchange={(v) => update("email", v)}
+              onChange={(v) => update("email", v)}
             />
 
             {/* Password  */}
