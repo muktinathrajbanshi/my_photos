@@ -24,6 +24,7 @@ const AlbumsPage = () => {
 
   const handleDeleteAlbum = async (e, id) => {
     e.stopPropagation();
+    console.log(id);
   };
 
   return (
