@@ -15,3 +15,8 @@ app.use((error, _req, res, _next) => {
   console.error(error);
   res.status(500).json({ message: error.message || "Internal Server Error!" });
 });
+
+const port = process.env.PORT || 3000;
+app.listen(port, () =>
+  console.log(`Server is running at http://localhost:${port}`),
+);
