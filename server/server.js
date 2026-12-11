@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json({ limit: "50mb" }));
 
 // API Routes
-app.get("/", (_req, res) => res.send("Server is running"));
+app.get("/", (_req, res) => res.send("Server is live"));
 
 app.use((error, _req, res, _next) => {
   console.error(error);
