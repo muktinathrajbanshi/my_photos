@@ -10,3 +10,8 @@ app.use(express.json({ limit: "50mb" }));
 
 // API Routes
 app.get("/", (_req, res) => res.send("Server is running"));
+
+app.use((error, _req, res, _next) => {
+  console.error(error);
+  res.status(500).json({ message: error.message || "Internal Server Error!" });
+});
