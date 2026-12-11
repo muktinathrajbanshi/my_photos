@@ -1,12 +1,16 @@
 import express from "express";
 import cors from "cors";
 import "dotenv/config";
+import { connectDB } from "./config/db.js";
 
 const app = express();
 
 // Middleware
 app.use(cors());
 app.use(express.json({ limit: "50mb" }));
+
+// Connect Database
+connectDB();
 
 // API Routes
 app.get("/", (_req, res) => res.send("Server is live"));
