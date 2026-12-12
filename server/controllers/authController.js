@@ -1,3 +1,5 @@
+import { User } from "../models/User";
+
 export const register = async (req, res) => {
   try {
     const { name, email, password } = req.body;
@@ -6,7 +8,11 @@ export const register = async (req, res) => {
       res
         .status(400)
         .json({ message: "Name, email and password are required" });
+      return;
     }
+
+    const normalizedEmail = email.toLowerCase().trim();
+    const existing = await User;
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
