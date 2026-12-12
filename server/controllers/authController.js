@@ -1,6 +1,12 @@
 export const register = async (req, res) => {
   try {
     const { name, email, password } = req.body;
+
+    if (!name || !email || !password) {
+      res
+        .status(400)
+        .json({ message: "Name, email and password are required" });
+    }
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
