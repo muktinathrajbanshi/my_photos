@@ -13,6 +13,11 @@ export const register = async (req, res) => {
 
     const normalizedEmail = email.toLowerCase().trim();
     const existing = await User.findOne({ email: normalizedEmail });
+    if (existing) {
+      res
+        .status(400)
+        .json({ message: "An account with this email already exists" });
+    }
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
