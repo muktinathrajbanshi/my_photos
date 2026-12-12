@@ -1,4 +1,5 @@
 import { User } from "../models/User.js";
+import bcrypt from "bcryptjs";
 
 export const register = async (req, res) => {
   try {
@@ -19,6 +20,8 @@ export const register = async (req, res) => {
         .json({ message: "An account with this email already exists" });
       return;
     }
+
+    const hashedPassword = await bcrypt;
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
