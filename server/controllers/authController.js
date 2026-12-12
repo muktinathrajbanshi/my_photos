@@ -11,3 +11,10 @@ export const login = async (req, res) => {
     res.status(500).json({ message: error.message || "Failed to login" });
   }
 };
+
+export const getMe = async (req, res) => {
+  try {
+  } catch (error) {
+    res.status(500).json({ message: error.message || "Failed to fetch user" });
+  }
+};
