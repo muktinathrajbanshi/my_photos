@@ -17,6 +17,7 @@ export const register = async (req, res) => {
       res
         .status(400)
         .json({ message: "An account with this email already exists" });
+      return;
     }
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
