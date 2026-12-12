@@ -1,4 +1,4 @@
-import { User } from "../models/User";
+import { User } from "../models/User.js";
 
 export const register = async (req, res) => {
   try {
@@ -12,7 +12,7 @@ export const register = async (req, res) => {
     }
 
     const normalizedEmail = email.toLowerCase().trim();
-    const existing = await User;
+    const existing = await User.findOne({ email: normalizedEmail });
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
