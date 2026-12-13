@@ -5,6 +5,7 @@ import jwt from "jsonwebtoken";
 const signToken = (user) => {
   return jwt.sign({
     id: user._id.toString(),
+    email: user.email,
   });
 };
 
