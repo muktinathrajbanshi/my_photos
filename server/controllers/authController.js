@@ -61,7 +61,13 @@ export const login = async (req, res) => {
     }
 
     const normalizedEmail = email.toLowerCase().trim();
-    const user = await User.findOne({ email: normalizedEmail });
+    const user = await User.findOne({ email: normalizedEmail }).select(
+      "+password",
+    );
+
+    if (!user || !user.password) {
+      res.status(401).json({ message: "Invalid email or password" });
+    }
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to login" });
   }
