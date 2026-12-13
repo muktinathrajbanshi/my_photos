@@ -6,6 +6,7 @@ const signToken = (user) => {
   return jwt.sign({
     id: user._id.toString(),
     email: user.email,
+    name: user.name,
   });
 };
 
