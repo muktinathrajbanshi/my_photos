@@ -59,6 +59,9 @@ export const login = async (req, res) => {
       res.status(400).json({ message: "Email and password are required" });
       return;
     }
+
+    const normalizedEmail = email.toLowerCase().trim();
+    const user = await User.findOne({ email: normalizedEmail });
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to login" });
   }
