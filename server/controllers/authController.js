@@ -53,6 +53,12 @@ export const register = async (req, res) => {
 
 export const login = async (req, res) => {
   try {
+    const { email, password } = req.body;
+
+    if (!email || !password) {
+      res.status(400).json({ message: "Email and password are required" });
+      return;
+    }
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to login" });
   }
