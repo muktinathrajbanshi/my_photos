@@ -89,6 +89,9 @@ export const login = async (req, res) => {
 export const getMe = async (req, res) => {
   try {
     const user = await User.findById(res.user?.id);
+    if (!user) {
+      res.status(404).json({ message: "User not found" });
+    }
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to fetch user" });
   }
