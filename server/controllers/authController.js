@@ -3,11 +3,15 @@ import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 
 const signToken = (user) => {
-  return jwt.sign({
-    id: user._id.toString(),
-    email: user.email,
-    name: user.name,
-  });
+  return jwt.sign(
+    {
+      id: user._id.toString(),
+      email: user.email,
+      name: user.name,
+    },
+    process.env.JWT_SECRET,
+    { expiresIn: "30d" },
+  );
 };
 
 export const register = async (req, res) => {
