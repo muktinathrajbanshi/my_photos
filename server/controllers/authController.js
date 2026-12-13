@@ -22,6 +22,11 @@ export const register = async (req, res) => {
     }
 
     const hashedPassword = await bcrypt.hash(password, 10);
+    const user = await User.create({
+      name: name.trim(),
+      email: normalizedEmail,
+      password: hashedPassword,
+    });
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
