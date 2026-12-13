@@ -40,6 +40,12 @@ export const register = async (req, res) => {
       email: normalizedEmail,
       password: hashedPassword,
     });
+
+    const token = signToken(user);
+    res.status(201).json({
+      token,
+      user: { _id: user._id, name },
+    });
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
   }
