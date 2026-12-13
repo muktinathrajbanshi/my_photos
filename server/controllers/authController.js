@@ -77,6 +77,10 @@ export const login = async (req, res) => {
     }
 
     const token = signToken(user);
+    res.json({
+      token,
+      user: { _id: user._id, name: user.name, email: user.email },
+    });
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to login" });
   }
