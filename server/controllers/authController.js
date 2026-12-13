@@ -1,5 +1,12 @@
 import { User } from "../models/User.js";
 import bcrypt from "bcryptjs";
+import jwt from "jsonwebtoken";
+
+const signToken = (user) => {
+  return jwt.sign({
+    id: user._id.toString(),
+  });
+};
 
 export const register = async (req, res) => {
   try {
