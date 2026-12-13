@@ -44,7 +44,7 @@ export const register = async (req, res) => {
     const token = signToken(user);
     res.status(201).json({
       token,
-      user: { _id: user._id, name },
+      user: { _id: user._id, name: user.name, email: user.email },
     });
   } catch (error) {
     res.status(500).json({ message: error.message || "Failed to register" });
