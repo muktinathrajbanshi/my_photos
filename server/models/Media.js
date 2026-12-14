@@ -6,6 +6,7 @@ const mediaSchema = new Schema(
     title: { type: String, required: true },
     thumbnailUrl: { type: String, default: "" },
     fieldId: { type: String, default: "" },
+    size: { type: Number, default: 0 },
   },
   { timestamps: true },
 );
