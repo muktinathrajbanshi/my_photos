@@ -1,8 +1,9 @@
 import { Router } from "express";
 import { getMe, login, register } from "../controllers/authController";
+import { requireAuth } from "../middleware/auth.js";
 
 const authRouter = Router();
 
 authRouter.post("/register", register);
 authRouter.post("/login", login);
-authRouter.get("/me", getMe);
+authRouter.get("/me", requireAuth, getMe);
