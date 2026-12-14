@@ -1,7 +1,8 @@
 import { Router } from "express";
-import { login, register } from "../controllers/authController";
+import { getMe, login, register } from "../controllers/authController";
 
 const authRouter = Router();
 
 authRouter.post("/register", register);
 authRouter.post("/login", login);
+authRouter.get("/me", getMe);
