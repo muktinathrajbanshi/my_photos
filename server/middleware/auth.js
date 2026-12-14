@@ -7,6 +7,7 @@ export const requireAuth = (req, res, next) => {
       res.status(401).json({ message: "Authentication required" });
       return;
     }
-    res.json({ user });
+    const token = header.split("  ")[1];
+    const decoded = jwt.verify(token, process.env.JWT_SECRET);
   } catch (error) {}
 };
