@@ -23,6 +23,7 @@ const mediaSchema = new Schema(
       required: true,
       index: true,
     },
+    isFavorite: { type: Boolean, default: false, index: true },
   },
   { timestamps: true },
 );
