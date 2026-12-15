@@ -14,6 +14,7 @@ const mediaSchema = new Schema(
       enum: ["image", "video"],
       index: true,
     },
+    duration: { type: Number, default: 0 },
   },
   { timestamps: true },
 );
