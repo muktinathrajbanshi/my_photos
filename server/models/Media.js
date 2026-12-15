@@ -33,4 +33,4 @@ const mediaSchema = new Schema(
 
 mediaSchema.index({ objects: 1 });
 
-export const Media = model("Media", userSchema);
+export const Media = model("Media", mediaSchema);
