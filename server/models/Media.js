@@ -15,6 +15,7 @@ const mediaSchema = new Schema(
       index: true,
     },
     duration: { type: Number, default: 0 },
+    width: { type: Number, default: 0 },
   },
   { timestamps: true },
 );
