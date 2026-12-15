@@ -31,4 +31,6 @@ const mediaSchema = new Schema(
   { timestamps: true },
 );
 
-export const User = model("User", userSchema);
+mediaSchema.index({ objects: 1 });
+
+export const Media = model("Media", userSchema);
