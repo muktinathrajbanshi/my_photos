@@ -16,6 +16,8 @@ const mediaSchema = new Schema(
     },
     duration: { type: Number, default: 0 },
     width: { type: Number, default: 0 },
+    height: { type: Number, default: 0 },
+    owner: { type: Schema.Types.ObjectId },
   },
   { timestamps: true },
 );
