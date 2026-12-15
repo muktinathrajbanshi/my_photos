@@ -5,3 +5,5 @@ export const getMedia = async (req, res) => {};
 export const toggleFavorite = async (req, res) => {};
 
 export const toggleTrash = async (req, res) => {};
+
+export const getTrash = async (req, res) => {};
