@@ -8,6 +8,12 @@ const mediaSchema = new Schema(
     fieldId: { type: String, default: "" },
     size: { type: Number, default: 0 },
     format: { type: String, default: "jpg" },
+    mediaType: {
+      type: String,
+      default: "image",
+      enum: ["image", "video"],
+      index: true,
+    },
   },
   { timestamps: true },
 );
