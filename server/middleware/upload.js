@@ -9,6 +9,13 @@ export const upload = multer({
     files: 20, // max 20 files per batch upload
   },
   fileFilter: (_req, file, cb) => {
-    if(file.mimetype.startsWith("image/") || file.mimetype.startsWith("video/"))
-  }
+    if (
+      file.mimetype.startsWith("image/") ||
+      file.mimetype.startsWith("video/")
+    ) {
+      cb(null, true);
+    } else {
+      cb(new Error("Only image and video file are allowed"));
+    }
+  },
 });
