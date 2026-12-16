@@ -3,6 +3,13 @@ export const uploadMedia = async (req, res) => {
     const files = req.files;
     if (!files || files.length === 0) {
       res.status(400).json({ message: "No files uploaded" });
+      return;
+    }
+
+    const uploadedMedia = [];
+    for (const file of files) {
+      const isVideo = file.mimetype.startsWith("video/");
+      const mediaType = isVideo ? "video" : "image";
     }
   } catch (error) {}
 };
