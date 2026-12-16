@@ -1,4 +1,8 @@
-export const uploadMedia = async (req, res) => {};
+export const uploadMedia = async (req, res) => {
+  try {
+    const files = req.files;
+  } catch (error) {}
+};
 
 export const getMedia = async (req, res) => {};
 
