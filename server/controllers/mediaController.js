@@ -9,3 +9,5 @@ export const toggleTrash = async (req, res) => {};
 export const getTrash = async (req, res) => {};
 
 export const deleteMediaPermanent = async (req, res) => {};
+
+export const emptyTrash = async (req, res) => {};
