@@ -1,5 +1,7 @@
-import ImageKit from "@imagekit/nodejs";
+import { ImageKit, toFile } from "@imagekit/nodejs";
 
-const client = new ImageKit({
-  privateKey: process.env["IMAGEKIT_PRIVATE_KEY"],
+export const imagekit = new ImageKit({
+  privateKey: process.env.IMAGEKIT_PRIVATE_KEY || "",
 });
+
+export { toFile };
