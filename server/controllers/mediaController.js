@@ -15,6 +15,11 @@ export const uploadMedia = async (req, res) => {
       const fileObj = await toFile(file.buffer, file.originalname, {
         type: file.mimetype,
       });
+
+      const uploadParams = {
+        file: fileObj,
+        fileName: `${Date.now()}`,
+      };
     }
   } catch (error) {}
 };
