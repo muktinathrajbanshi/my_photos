@@ -1,3 +1,5 @@
+import { toFile } from "@imagekit/nodejs";
+
 export const uploadMedia = async (req, res) => {
   try {
     const files = req.files;
@@ -10,6 +12,9 @@ export const uploadMedia = async (req, res) => {
     for (const file of files) {
       const isVideo = file.mimetype.startsWith("video/");
       const mediaType = isVideo ? "video" : "image";
+      const fileObj = await toFile(file.buffer, file.originalname, {
+        type: file.mimetype,
+      });
     }
   } catch (error) {}
 };
