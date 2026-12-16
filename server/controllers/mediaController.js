@@ -1,6 +1,9 @@
 export const uploadMedia = async (req, res) => {
   try {
     const files = req.files;
+    if (!files || files.length === 0) {
+      res.status(400).json({ message: "No files uploaded" });
+    }
   } catch (error) {}
 };
 
