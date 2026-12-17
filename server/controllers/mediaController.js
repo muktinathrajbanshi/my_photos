@@ -39,6 +39,10 @@ export const uploadMedia = async (req, res) => {
       const title = file.originalname;
       const endpoint = process.env.IMAGEKIT_URL_ENDPOINT;
       const imagePath = ikRes.filePath;
+      const transformation = "tr:w-400";
+      const thumbnailUrl = isVideo
+        ? `${endpoint}/${transformation}/${imagePath}/ik-thumbnail.jpg`
+        : `${endpoint}/${transformation}/${imagePath}`;
     }
   } catch (error) {}
 };
