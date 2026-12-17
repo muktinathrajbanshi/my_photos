@@ -19,6 +19,7 @@ export const uploadMedia = async (req, res) => {
       const uploadParams = {
         file: fileObj,
         fileName: `${Date.now()}-${file.originalname}`,
+        folder: isVideo ? "/my-videos" : "/my-photos"
       };
     }
   } catch (error) {}
