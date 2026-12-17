@@ -1,5 +1,4 @@
-import { toFile } from "@imagekit/nodejs";
-import { imagekit } from "../config/imageKit.js";
+import { imagekit, toFile } from "../config/imageKit.js";
 
 export const uploadMedia = async (req, res) => {
   try {
@@ -35,7 +34,9 @@ export const uploadMedia = async (req, res) => {
         ];
       }
 
-      const ikRes = await imagekit;
+      const ikRes = await imagekit.files.upload(uploadParams);
+
+      const title = file.originalname;
     }
   } catch (error) {}
 };
