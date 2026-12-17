@@ -28,6 +28,8 @@ export const uploadMedia = async (req, res) => {
         uploadParams.extensions = [
           {
             name: "google-auto-tagging",
+            minConfidence: 60,
+            maxTags: 10,
           },
         ];
       }
