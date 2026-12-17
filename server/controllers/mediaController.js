@@ -54,7 +54,9 @@ export const uploadMedia = async (req, res) => {
         });
       }
 
-      const item = await Media.create();
+      const item = await Media.create({
+        title: title || (isVideo ? "Untitled Video" : "Untitled Photo"),
+      });
     }
   } catch (error) {}
 };
