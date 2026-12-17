@@ -23,6 +23,14 @@ export const uploadMedia = async (req, res) => {
         useUniqueFileName: true,
         responseFields: ["tags"],
       };
+
+      if (!isVideo) {
+        uploadParams.extensions = [
+          {
+            name: "google-auto-tagging",
+          },
+        ];
+      }
     }
   } catch (error) {}
 };
