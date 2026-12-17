@@ -37,6 +37,8 @@ export const uploadMedia = async (req, res) => {
       const ikRes = await imagekit.files.upload(uploadParams);
 
       const title = file.originalname;
+      const endpoint = process.env.IMAGEKIT_URL_ENDPOINT;
+      const imagePath = ikRes.filePath;
     }
   } catch (error) {}
 };
