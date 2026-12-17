@@ -43,6 +43,10 @@ export const uploadMedia = async (req, res) => {
       const thumbnailUrl = isVideo
         ? `${endpoint}/${transformation}/${imagePath}/ik-thumbnail.jpg`
         : `${endpoint}/${transformation}/${imagePath}`;
+
+      const detectedObjects = [];
+      if (ikRes.AITags && Array.isArray(ikRes.AITags)) {
+      }
     }
   } catch (error) {}
 };
