@@ -59,6 +59,8 @@ export const uploadMedia = async (req, res) => {
         url: ikRes.url,
         thumbnailUrl,
         fieldId: ikRes.fileId,
+        size: ikRes.size || file.size,
+        format: ikRes.fileType || (isVideo ? "mp4" : "jpg"),
       });
     }
   } catch (error) {}
