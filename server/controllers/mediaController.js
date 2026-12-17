@@ -1,4 +1,5 @@
 import { imagekit, toFile } from "../config/imageKit.js";
+import { Media } from "../models/Media.js";
 
 export const uploadMedia = async (req, res) => {
   try {
@@ -52,6 +53,8 @@ export const uploadMedia = async (req, res) => {
           }
         });
       }
+
+      const item = await Media.create();
     }
   } catch (error) {}
 };
