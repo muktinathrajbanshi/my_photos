@@ -56,6 +56,9 @@ export const uploadMedia = async (req, res) => {
 
       const item = await Media.create({
         title: title || (isVideo ? "Untitled Video" : "Untitled Photo"),
+        url: ikRes.url,
+        thumbnailUrl,
+        fieldId: ikRes.fileId,
       });
     }
   } catch (error) {}
