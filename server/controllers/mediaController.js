@@ -48,7 +48,7 @@ export const uploadMedia = async (req, res) => {
       if (ikRes.AITags && Array.isArray(ikRes.AITags)) {
         ikRes.AITags.forEach((tag) => {
           if (tag.name && typeof tag.name === "string") {
-            detectedObjects.push();
+            detectedObjects.push(tag.name.toLowerCase().trim());
           }
         });
       }
