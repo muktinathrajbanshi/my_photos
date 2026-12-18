@@ -65,7 +65,11 @@ export const uploadMedia = async (req, res) => {
         duration: ikRes.duration || 0,
         width: ikRes.width || 1200,
         height: ikRes.height || 800,
+        owner: req.user?.id,
+        objects: detectedObjects,
       });
+
+      uploadMedia.push(item);
     }
   } catch (error) {}
 };
