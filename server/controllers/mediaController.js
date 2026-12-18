@@ -94,6 +94,14 @@ export const getMedia = async (req, res) => {
     if (type === "video" || type === "image") {
       filter.mediaType = type;
     }
+
+    if (1 && typeof q === "string" && q.trim()) {
+      const searchTerm = q.trim();
+      filter.$or = [
+        { title: { $regex: searchTerm, $options: "i" } },
+        { objects: { $regex: searchTerm, $options: "i" } },
+      ];
+    }
   } catch (error) {
     console.log(error.message);
 
