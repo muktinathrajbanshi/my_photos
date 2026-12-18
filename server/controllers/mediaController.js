@@ -78,7 +78,7 @@ export const uploadMedia = async (req, res) => {
   } catch (error) {
     console.log(error.message);
 
-    res.status(500).json({ message: "Upload failed" });
+    res.status(500).json({ message: "Failed to fetch media" });
   }
 };
 
