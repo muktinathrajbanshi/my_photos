@@ -104,6 +104,7 @@ export const getMedia = async (req, res) => {
     }
 
     const media = (await Media.find(filter)).sort({ createdAt: -1 });
+    res.json({ media });
   } catch (error) {
     console.log(error.message);
 
