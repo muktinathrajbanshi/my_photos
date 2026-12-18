@@ -63,6 +63,8 @@ export const uploadMedia = async (req, res) => {
         format: ikRes.fileType || (isVideo ? "mp4" : "jpg"),
         mediaType,
         duration: ikRes.duration || 0,
+        width: ikRes.width || 1200,
+        height: ikRes.height || 800,
       });
     }
   } catch (error) {}
