@@ -102,6 +102,8 @@ export const getMedia = async (req, res) => {
         { objects: { $regex: searchTerm, $options: "i" } },
       ];
     }
+
+    const media = (await Media.find(filter)).sort({ createdAt: -1 });
   } catch (error) {
     console.log(error.message);
 
