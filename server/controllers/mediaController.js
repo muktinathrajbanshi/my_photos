@@ -82,7 +82,14 @@ export const uploadMedia = async (req, res) => {
   }
 };
 
-export const getMedia = async (req, res) => {};
+export const getMedia = async (req, res) => {
+  try {
+  } catch (error) {
+    console.log(error.message);
+
+    res.status(500).json({ message: "Upload failed" });
+  }
+};
 
 export const toggleFavorite = async (req, res) => {};
 
