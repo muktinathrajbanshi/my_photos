@@ -61,6 +61,8 @@ export const uploadMedia = async (req, res) => {
         fieldId: ikRes.fileId,
         size: ikRes.size || file.size,
         format: ikRes.fileType || (isVideo ? "mp4" : "jpg"),
+        mediaType,
+        duration: ikRes.duration || 0,
       });
     }
   } catch (error) {}
