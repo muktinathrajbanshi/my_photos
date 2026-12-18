@@ -112,7 +112,14 @@ export const getMedia = async (req, res) => {
   }
 };
 
-export const toggleFavorite = async (req, res) => {};
+export const toggleFavorite = async (req, res) => {
+  try {
+  } catch (error) {
+    console.log(error.message);
+
+    res.status(500).json({ message: "Failed to fetch media" });
+  }
+};
 
 export const toggleTrash = async (req, res) => {};
 
