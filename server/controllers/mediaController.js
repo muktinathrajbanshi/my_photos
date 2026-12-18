@@ -73,8 +73,11 @@ export const uploadMedia = async (req, res) => {
     }
     res.status(201).json({
       message: `Successfully uploaded ${uploadedMedia.length} item (s)`,
+      media: uploadedMedia,
     });
-  } catch (error) {}
+  } catch (error) {
+    res.status(500).json({ message: "Upload failed" });
+  }
 };
 
 export const getMedia = async (req, res) => {};
