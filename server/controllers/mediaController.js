@@ -84,10 +84,12 @@ export const uploadMedia = async (req, res) => {
 
 export const getMedia = async (req, res) => {
   try {
+    const { favorite, q, type } = req.query;
+    const filter = { owner: req.user?.id, isTrash: false };
   } catch (error) {
     console.log(error.message);
 
-    res.status(500).json({ message: "Upload failed" });
+    res.status(500).json({ message: "Failed to fetch media" });
   }
 };
 
