@@ -114,10 +114,12 @@ export const getMedia = async (req, res) => {
 
 export const toggleFavorite = async (req, res) => {
   try {
+    const { id } = req.params;
+    const item = await Media.findOne({ _id: id, owner: req.user?.id });
   } catch (error) {
     console.log(error.message);
 
-    res.status(500).json({ message: "Failed to fetch media" });
+    res.status(500).json({ message: "Failed to update favorite status" });
   }
 };
 
