@@ -90,6 +90,10 @@ export const getMedia = async (req, res) => {
     if (favorite === "true") {
       filter.isFavorite = true;
     }
+
+    if (type === "video" || type === "image") {
+      filter.mediaType = type;
+    }
   } catch (error) {
     console.log(error.message);
 
