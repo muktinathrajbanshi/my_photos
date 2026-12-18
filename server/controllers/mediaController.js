@@ -86,6 +86,10 @@ export const getMedia = async (req, res) => {
   try {
     const { favorite, q, type } = req.query;
     const filter = { owner: req.user?.id, isTrash: false };
+
+    if (favorite === "true") {
+      filter.isFavorite = true;
+    }
   } catch (error) {
     console.log(error.message);
 
