@@ -71,6 +71,9 @@ export const uploadMedia = async (req, res) => {
 
       uploadMedia.push(item);
     }
+    res.status(201).json({
+      message: `Successfully uploaded ${uploadedMedia.length} item (s)`,
+    });
   } catch (error) {}
 };
 
