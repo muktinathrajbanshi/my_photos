@@ -122,6 +122,8 @@ export const toggleFavorite = async (req, res) => {
     }
     item.isFavorite = !item.isFavorite;
     await item.save();
+
+    res.json({ media: item });
   } catch (error) {
     console.log(error.message);
 
