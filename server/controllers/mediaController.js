@@ -143,6 +143,7 @@ export const toggleTrash = async (req, res) => {
     }
     item.isTrash = !restore;
     item.trashedAt = restore ? null : new Date();
+    await item.save();
   } catch (error) {
     console.log(error.message);
 
