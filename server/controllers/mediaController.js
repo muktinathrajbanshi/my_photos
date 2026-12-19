@@ -162,6 +162,8 @@ export const getTrash = async (req, res) => {
       owner: req.user?.id,
       isTrash: true,
     }).sort({ trashedAt: -1 });
+
+    res.json({ media });
   } catch (error) {
     console.log(error.message);
 
