@@ -160,7 +160,8 @@ export const getTrash = async (req, res) => {
   try {
     const media = await Media.find({
       owner: req.user?.id,
-    });
+      isTrash: true,
+    }).sort({ trashedAt: -1 });
   } catch (error) {
     console.log(error.message);
 
