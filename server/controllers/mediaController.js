@@ -147,6 +147,7 @@ export const toggleTrash = async (req, res) => {
 
     res.json({
       message: restore ? "Restored from trash" : "Moved to trash",
+      media: item,
     });
   } catch (error) {
     console.log(error.message);
