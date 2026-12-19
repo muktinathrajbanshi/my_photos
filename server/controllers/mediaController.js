@@ -171,7 +171,14 @@ export const getTrash = async (req, res) => {
   }
 };
 
-export const deleteMediaPermanent = async (req, res) => {};
+export const deleteMediaPermanent = async (req, res) => {
+  try {
+    const { id } = req.params;
+  } catch (error) {
+    console.log(error.message);
+    res.status(500).json({ message: "Failed to delete media" });
+  }
+};
 
 export const emptyTrash = async (req, res) => {};
 
