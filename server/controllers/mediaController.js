@@ -135,6 +135,12 @@ export const toggleTrash = async (req, res) => {
   try {
     const { id } = req.params;
     const { restore } = req.body;
+
+    const item = await Media.findOne({ _id: id, owner: req.user?.id });
+    if (!item) {
+      res.status(404).json({ message: "Media not found" });
+      return;
+    }
   } catch (error) {
     console.log(error.message);
 
