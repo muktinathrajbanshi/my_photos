@@ -141,6 +141,8 @@ export const toggleTrash = async (req, res) => {
       res.status(404).json({ message: "Media not found" });
       return;
     }
+    item.isTrash = !restore;
+    item.trashedAt = restore ? null : new Date();
   } catch (error) {
     console.log(error.message);
 
