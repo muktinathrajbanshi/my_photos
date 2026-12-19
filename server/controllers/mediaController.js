@@ -121,6 +121,7 @@ export const toggleFavorite = async (req, res) => {
       return;
     }
     item.isFavorite = !item.isFavorite;
+    await item.save();
   } catch (error) {
     console.log(error.message);
 
