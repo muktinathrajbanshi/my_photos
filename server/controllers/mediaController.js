@@ -118,7 +118,9 @@ export const toggleFavorite = async (req, res) => {
     const item = await Media.findOne({ _id: id, owner: req.user?.id });
     if (!item) {
       res.status(404).json({ message: "Media not found" });
+      return;
     }
+    item.isFavorite = !item.isFavorite;
   } catch (error) {
     console.log(error.message);
 
