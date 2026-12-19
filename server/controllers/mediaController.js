@@ -131,7 +131,14 @@ export const toggleFavorite = async (req, res) => {
   }
 };
 
-export const toggleTrash = async (req, res) => {};
+export const toggleTrash = async (req, res) => {
+  try {
+  } catch (error) {
+    console.log(error.message);
+
+    res.status(500).json({ message: "Failed to update favorite status" });
+  }
+};
 
 export const getTrash = async (req, res) => {};
 
