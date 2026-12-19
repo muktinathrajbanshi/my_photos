@@ -158,10 +158,13 @@ export const toggleTrash = async (req, res) => {
 
 export const getTrash = async (req, res) => {
   try {
+    const media = await Media.find({
+      owner: req.user?.id,
+    });
   } catch (error) {
     console.log(error.message);
 
-    res.status(500).json({ message: "Failed to update trash status" });
+    res.status(500).json({ message: "Failed to fetch trash" });
   }
 };
 
