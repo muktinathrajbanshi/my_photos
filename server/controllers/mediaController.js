@@ -188,7 +188,9 @@ export const deleteMediaPermanent = async (req, res) => {
     if (item.fileId) {
       try {
         await imagekit.files.delete(item.fileId);
-      } catch (error) {}
+      } catch (err) {
+        console.warn("[ImageKit] File deletion failed:", err?.message);
+      }
     }
   } catch (error) {
     console.log(error.message);
