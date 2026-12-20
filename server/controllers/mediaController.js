@@ -221,7 +221,7 @@ export const emptyTrash = async (req, res) => {
     });
   } catch (error) {
     console.log(error.message);
-    res.status(500).json({ message: "Failed to delete media" });
+    res.status(500).json({ message: "Failed to empty trash" });
   }
 };
 
@@ -229,6 +229,6 @@ export const getStorageStats = async (req, res) => {
   try {
   } catch (error) {
     console.log(error.message);
-    res.status(500).json({ message: "Failed to empty trash" });
+    res.status(500).json({ message: "Failed to get stats" });
   }
 };
