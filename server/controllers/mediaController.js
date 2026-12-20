@@ -224,6 +224,9 @@ export const getStorageStats = async (req, res) => {
       // update the album
       await item.deleteOne();
     }
+    res.json({
+      message: `Emptied trash (${trashedMedia.length} items removed)`,
+    });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to empty trash" });
