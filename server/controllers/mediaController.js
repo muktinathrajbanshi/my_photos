@@ -184,6 +184,12 @@ export const deleteMediaPermanent = async (req, res) => {
       res.status(404).json({ message: "Media not found" });
       return;
     }
+
+    if (item.fileId) {
+      try {
+        await imagekit.files.delete(item.fileId);
+      } catch (error) {}
+    }
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to delete media" });
