@@ -220,6 +220,9 @@ export const getStorageStats = async (req, res) => {
       } catch (error) {
         console.warn("[ImageKit] File deletion failed:", err?.message);
       }
+
+      // update the album
+      await item.deleteOne();
     }
   } catch (error) {
     console.log(error.message);
