@@ -196,6 +196,7 @@ export const deleteMediaPermanent = async (req, res) => {
     // Remove media from any albums
 
     await item.deleteOne();
+    res.json({ message: "Media permanently deleted" });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to delete media" });
