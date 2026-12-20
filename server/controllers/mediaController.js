@@ -192,6 +192,10 @@ export const deleteMediaPermanent = async (req, res) => {
         console.warn("[ImageKit] File deletion failed:", err?.message);
       }
     }
+
+    // Remove media from any albums
+
+    await item.deleteOne();
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to delete media" });
