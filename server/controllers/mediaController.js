@@ -213,6 +213,7 @@ export const emptyTrash = async (req, res) => {
 
 export const getStorageStats = async (req, res) => {
   try {
+    const trashMedia = await Media.find({ owner: req.user?.id, isTrash: true });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to empty trash" });
