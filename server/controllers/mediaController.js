@@ -227,6 +227,7 @@ export const emptyTrash = async (req, res) => {
 
 export const getStorageStats = async (req, res) => {
   try {
+    const userId = req.user?.id;
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to get stats" });
