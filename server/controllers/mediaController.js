@@ -205,14 +205,6 @@ export const deleteMediaPermanent = async (req, res) => {
 
 export const emptyTrash = async (req, res) => {
   try {
-  } catch (error) {
-    console.log(error.message);
-    res.status(500).json({ message: "Failed to delete media" });
-  }
-};
-
-export const getStorageStats = async (req, res) => {
-  try {
     const trashMedia = await Media.find({ owner: req.user?.id, isTrash: true });
     for (const item of trashMedia) {
       try {
@@ -227,6 +219,14 @@ export const getStorageStats = async (req, res) => {
     res.json({
       message: `Emptied trash (${trashedMedia.length} items removed)`,
     });
+  } catch (error) {
+    console.log(error.message);
+    res.status(500).json({ message: "Failed to delete media" });
+  }
+};
+
+export const getStorageStats = async (req, res) => {
+  try {
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to empty trash" });
