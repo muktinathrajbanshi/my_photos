@@ -217,7 +217,9 @@ export const getStorageStats = async (req, res) => {
     for (const item of trashMedia) {
       try {
         await imagekit.files.delete(item.fileId);
-      } catch (error) {}
+      } catch (error) {
+        console.warn("[ImageKit] File deletion failed:", err?.message);
+      }
     }
   } catch (error) {
     console.log(error.message);
