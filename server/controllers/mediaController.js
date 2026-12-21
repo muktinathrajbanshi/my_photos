@@ -213,7 +213,7 @@ export const emptyTrash = async (req, res) => {
         console.warn("[ImageKit] File deletion failed:", err?.message);
       }
 
-      // update the album
+      await Album.updateMany({ photos: item._id });
       await item.deleteOne();
     }
     res.json({
