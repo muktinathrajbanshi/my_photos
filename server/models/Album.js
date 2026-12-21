@@ -10,6 +10,7 @@ const mediaSchema = new Schema(
       required: true,
       index: true,
     },
+    photos: [{ type: Schema.Types.ObjectId, ref: "Media" }],
   },
   { timestamps: true },
 );
