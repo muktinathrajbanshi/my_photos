@@ -233,6 +233,7 @@ export const getStorageStats = async (req, res) => {
     const totalBytes = activeMedia.reduce((sum, p) => sum + (p.size || 0), 0);
 
     // albumCount
+    const albumCount = await Album.countDocuments({ owner: userId });
 
     const videoCount = activeMedia.filter(
       (p) => p.mediaType === "video",
