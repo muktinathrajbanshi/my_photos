@@ -244,6 +244,7 @@ export const getStorageStats = async (req, res) => {
       imageCount,
       videoCount,
       favoriteCount,
+      totalBytes,
     });
   } catch (error) {
     console.log(error.message);
