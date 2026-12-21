@@ -230,7 +230,14 @@ export const getStorageStats = async (req, res) => {
     const userId = req.user?.id;
     const activeMedia = await Media.find({ owner: userId, isTrash: false });
     const favoriteCount = activeMedia.filter((p) => p.isFavorite).length;
-    const totalBytes = activeMedia.reduce((sum, p) => sum + p.size);
+    const totalBytes = activeMedia.reduce((sum, p) => sum + (p.size || 0), 0);
+
+    // albumCount
+
+    const videoCount = activeMedia.filter(
+      (p) => p.mediaType === "video",
+    ).length;
+    const imageCount = activeMedia.length - videoCount;
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to get stats" });
