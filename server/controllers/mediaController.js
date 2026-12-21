@@ -238,6 +238,13 @@ export const getStorageStats = async (req, res) => {
       (p) => p.mediaType === "video",
     ).length;
     const imageCount = activeMedia.length - videoCount;
+
+    res.json({
+      mediaCount: activeMedia.length,
+      imageCount,
+      videoCount,
+      favoriteCount,
+    });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to get stats" });
