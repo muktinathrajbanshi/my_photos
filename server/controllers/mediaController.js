@@ -194,6 +194,10 @@ export const deleteMediaPermanent = async (req, res) => {
     }
 
     // Remove media from any albums
+    await Album.updateMany(
+      { photos: item._id },
+      { $pull: { photos: item._id } },
+    );
 
     await item.deleteOne();
     res.json({ message: "Media permanently deleted" });
