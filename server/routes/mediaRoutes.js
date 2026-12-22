@@ -2,6 +2,7 @@ import { Router } from "express";
 import { requireAuth } from "../middleware/auth.js";
 import { upload } from "../middleware/upload.js";
 import {
+  emptyTrash,
   getMedia,
   getTrash,
   uploadMedia,
@@ -14,3 +15,4 @@ mediaRouter.use(requireAuth);
 mediaRouter.post("/upload", upload.array("media", 20), uploadMedia);
 mediaRouter.get("/", getMedia);
 mediaRouter.get("/trash", getTrash);
+mediaRouter.delete("/trash/empty", emptyTrash);
