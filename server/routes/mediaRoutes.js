@@ -2,6 +2,7 @@ import { Router } from "express";
 import { requireAuth } from "../middleware/auth.js";
 import { upload } from "../middleware/upload.js";
 import {
+  deleteMediaPermanent,
   emptyTrash,
   getMedia,
   getStorageStats,
@@ -21,4 +22,5 @@ mediaRouter.get("/trash", getTrash);
 mediaRouter.delete("/trash/empty", emptyTrash);
 mediaRouter.get("/stats", getStorageStats);
 mediaRouter.patch("/:id/favorite", toggleFavorite);
-mediaRouter.delete("/:id/trash", toggleTrash);
+mediaRouter.patch("/:id/trash", toggleTrash);
+mediaRouter.delete("/:id", deleteMediaPermanent);
