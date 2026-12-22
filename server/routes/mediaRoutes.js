@@ -24,3 +24,5 @@ mediaRouter.get("/stats", getStorageStats);
 mediaRouter.patch("/:id/favorite", toggleFavorite);
 mediaRouter.patch("/:id/trash", toggleTrash);
 mediaRouter.delete("/:id", deleteMediaPermanent);
+
+export default mediaRouter;
