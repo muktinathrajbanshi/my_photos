@@ -8,3 +8,4 @@ const mediaRouter = Router();
 mediaRouter.use(requireAuth);
 
 mediaRouter.post("/upload", upload.array("media", 20), uploadMedia);
+mediaRouter.get("/upload", upload.array("media", 20), uploadMedia);
