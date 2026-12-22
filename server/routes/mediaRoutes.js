@@ -6,6 +6,7 @@ import {
   getMedia,
   getStorageStats,
   getTrash,
+  toggleFavorite,
   uploadMedia,
 } from "../controllers/mediaController.js";
 
@@ -17,4 +18,5 @@ mediaRouter.post("/upload", upload.array("media", 20), uploadMedia);
 mediaRouter.get("/", getMedia);
 mediaRouter.get("/trash", getTrash);
 mediaRouter.delete("/trash/empty", emptyTrash);
-mediaRouter.delete("/stats", getStorageStats);
+mediaRouter.get("/stats", getStorageStats);
+mediaRouter.patch("/:id/favorite", toggleFavorite);
