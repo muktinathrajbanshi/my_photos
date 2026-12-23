@@ -1,3 +1,5 @@
+import { Album } from "../models/Album.js";
+
 export const createAlbum = async (req, res) => {
   try {
     const { title, description, photoIds } = req.body;
@@ -7,6 +9,8 @@ export const createAlbum = async (req, res) => {
     }
 
     const validPhotos = Array.isArray(photoIds) ? photoIds : [];
+
+    const album = await Album;
   } catch (error) {}
 };
 
