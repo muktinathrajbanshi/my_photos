@@ -26,7 +26,9 @@ export const createAlbum = async (req, res) => {
       });
 
     res.status(201).json({ album: populated || album });
-  } catch (error) {}
+  } catch (error) {
+    res.status(500).json({ message: "Failed to create album" });
+  }
 };
 
 export const getMyAlbums = async (req, res) => {};
