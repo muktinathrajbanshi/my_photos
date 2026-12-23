@@ -24,6 +24,8 @@ export const createAlbum = async (req, res) => {
         match: { isTrash: false },
         select: "thumbnailUrl url mediaType title",
       });
+
+    res.status(201).json({ album: populated || album });
   } catch (error) {}
 };
 
