@@ -1,4 +1,8 @@
-export const createAlbum = async (req, res) => {};
+export const createAlbum = async (req, res) => {
+  try {
+    const { title } = req.body;
+  } catch (error) {}
+};
 
 export const getMyAlbums = async (req, res) => {};
 
