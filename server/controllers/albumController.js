@@ -3,6 +3,7 @@ export const createAlbum = async (req, res) => {
     const { title, description, photoIds } = req.body;
     if (!title || !title.trim()) {
       res.status(400).json({ message: "Album title is required" });
+      return;
     }
   } catch (error) {}
 };
