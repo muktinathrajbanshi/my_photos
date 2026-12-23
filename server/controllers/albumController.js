@@ -5,6 +5,8 @@ export const createAlbum = async (req, res) => {
       res.status(400).json({ message: "Album title is required" });
       return;
     }
+
+    const validPhotos = Array.isArray(photoIds) ? photoIds : [];
   } catch (error) {}
 };
 
