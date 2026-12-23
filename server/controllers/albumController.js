@@ -32,7 +32,12 @@ export const createAlbum = async (req, res) => {
   }
 };
 
-export const getMyAlbums = async (req, res) => {};
+export const getMyAlbums = async (req, res) => {
+  try {
+  } catch (error) {
+    console.log(error.message);
+  }
+};
 
 export const getAlbumById = async (req, res) => {};
 
