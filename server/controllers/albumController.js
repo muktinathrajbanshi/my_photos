@@ -13,6 +13,7 @@ export const createAlbum = async (req, res) => {
     const album = await Album.create({
       title: title.trim(),
       description: description || "",
+      owner: req.user?.id,
     });
   } catch (error) {}
 };
