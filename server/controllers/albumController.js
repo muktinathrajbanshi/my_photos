@@ -16,6 +16,8 @@ export const createAlbum = async (req, res) => {
       owner: req.user?.id,
       photos: validPhotos,
     });
+
+    const populated = await Album.findById(album._id);
   } catch (error) {}
 };
 
