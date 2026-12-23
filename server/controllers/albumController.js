@@ -12,6 +12,7 @@ export const createAlbum = async (req, res) => {
 
     const album = await Album.create({
       title: title.trim(),
+      description: description || "",
     });
   } catch (error) {}
 };
