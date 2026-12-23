@@ -17,7 +17,13 @@ export const createAlbum = async (req, res) => {
       photos: validPhotos,
     });
 
-    const populated = await Album.findById(album._id);
+    const populated = await Album.findById(album._id)
+      .populate("owner", "name email")
+      .populate({
+        path: "photos",
+        match: { isTrash: false },
+        select: "thumbnailUrl url mediaType title",
+      });
   } catch (error) {}
 };
 
