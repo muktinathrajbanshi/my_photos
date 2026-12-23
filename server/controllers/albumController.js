@@ -14,6 +14,7 @@ export const createAlbum = async (req, res) => {
       title: title.trim(),
       description: description || "",
       owner: req.user?.id,
+      photos: validPhotos,
     });
   } catch (error) {}
 };
