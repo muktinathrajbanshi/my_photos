@@ -36,6 +36,7 @@ export const getMyAlbums = async (req, res) => {
   try {
   } catch (error) {
     console.log(error.message);
+    res.status(500).json({ message: "Failed to fetch album" });
   }
 };
 
