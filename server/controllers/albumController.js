@@ -10,7 +10,9 @@ export const createAlbum = async (req, res) => {
 
     const validPhotos = Array.isArray(photoIds) ? photoIds : [];
 
-    const album = await Album;
+    const album = await Album.create({
+      title: title.trim(),
+    });
   } catch (error) {}
 };
 
