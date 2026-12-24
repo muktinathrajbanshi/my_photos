@@ -41,6 +41,8 @@ export const getMyAlbums = async (req, res) => {
         select: "thumbnailUrl url mediaType title",
       })
       .sort({ updatedAt: -1 });
+
+    res.json({ album });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch album" });
