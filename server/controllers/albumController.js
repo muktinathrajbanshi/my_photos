@@ -34,7 +34,7 @@ export const createAlbum = async (req, res) => {
 
 export const getMyAlbums = async (req, res) => {
   try {
-    const album = await Album.find({ owner: req.user?.id })
+    const albums = await Album.find({ owner: req.user?.id }).populate("owner", "name email")
       .populate({
         path: "photos",
         match: { isTrash: false },
@@ -42,7 +42,7 @@ export const getMyAlbums = async (req, res) => {
       })
       .sort({ updatedAt: -1 });
 
-    res.json({ album });
+    res.json({ albums });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch album" });
@@ -51,6 +51,8 @@ export const getMyAlbums = async (req, res) => {
 
 export const getAlbumById = async (req, res) => {
   try {
+    const {id} = req.params;
+    const album = await
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch albums" });
