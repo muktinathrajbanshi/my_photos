@@ -61,7 +61,12 @@ export const getAlbumById = async (req, res) => {
       .populate({
         path: "photos",
         match: { isTrash: false },
+        options: { sort: { createdAt: -1 } },
       });
+
+    if (!album) {
+      res.status(404).json({ message: "Album not found" });
+    }
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch albums" });
