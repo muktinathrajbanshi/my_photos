@@ -34,7 +34,10 @@ export const createAlbum = async (req, res) => {
 
 export const getMyAlbums = async (req, res) => {
   try {
-    const album = await Album.find({ owner: req.user?.id });
+    const album = await Album.find({ owner: req.user?.id }).populate({
+      path: "photos",
+      match: { isTrash: false },
+    });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch album" });
