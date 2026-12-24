@@ -66,7 +66,9 @@ export const getAlbumById = async (req, res) => {
 
     if (!album) {
       res.status(404).json({ message: "Album not found" });
+      return;
     }
+    res.json({ album });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch albums" });
