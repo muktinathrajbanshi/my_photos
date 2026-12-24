@@ -75,7 +75,13 @@ export const getAlbumById = async (req, res) => {
   }
 };
 
-export const addPhotosToAlbum = async (req, res) => {};
+export const addPhotosToAlbum = async (req, res) => {
+  try {
+  } catch (error) {
+    console.log(error.message);
+    res.status(500).json({ message: "Failed to fetch albums" });
+  }
+};
 
 export const removePhotoFromAlbum = async (req, res) => {};
 
