@@ -82,7 +82,10 @@ export const addPhotosToAlbum = async (req, res) => {
 
     if (!Array.isArray(photoIds) || photoIds.length === 0) {
       res.status(400).json({ message: "photoIds array is required" });
+      return;
     }
+
+    const album = await Album.findOne({ _id: id, owner: req.user?.id });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to add photos to album" });
