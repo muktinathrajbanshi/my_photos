@@ -53,7 +53,10 @@ export const getMyAlbums = async (req, res) => {
 export const getAlbumById = async (req, res) => {
   try {
     const { id } = req.params;
-    const album = await Album.findOne({ _id: id, owner: req.user?.id });
+    const album = await Album.findOne({
+      _id: id,
+      owner: req.user?.id,
+    }).populate("owner", "name email");
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to fetch albums" });
