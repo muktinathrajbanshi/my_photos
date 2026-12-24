@@ -37,6 +37,7 @@ export const getMyAlbums = async (req, res) => {
     const album = await Album.find({ owner: req.user?.id }).populate({
       path: "photos",
       match: { isTrash: false },
+      select: "thumbnailUrl url mediaType title",
     });
   } catch (error) {
     console.log(error.message);
