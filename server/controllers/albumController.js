@@ -95,6 +95,7 @@ export const addPhotosToAlbum = async (req, res) => {
     const updatedPhotos = Array.from(
       new Set([...album.photos.map((p) => p.toString()), ...photoIds]),
     );
+    album.photos = updatedPhotos;
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to add photos to album" });
