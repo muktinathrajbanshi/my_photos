@@ -93,7 +93,7 @@ export const addPhotosToAlbum = async (req, res) => {
 
     // Add photos avoiding duplicates
     const updatedPhotos = Array.from(
-      new Set([...album.photos.map((p) => p.toString())]),
+      new Set([...album.photos.map((p) => p.toString()), ...photoIds]),
     );
   } catch (error) {
     console.log(error.message);
