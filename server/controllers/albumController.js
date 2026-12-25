@@ -88,7 +88,13 @@ export const addPhotosToAlbum = async (req, res) => {
     const album = await Album.findOne({ _id: id, owner: req.user?.id });
     if (!album) {
       res.status(404).json({ message: "Album not found" });
+      return;
     }
+
+    // Add photos avoiding duplicates
+    const updatedPhotos = Array.from(
+      new Set([...album.photos.map((p) => p.toString())]),
+    );
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to add photos to album" });
