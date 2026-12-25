@@ -112,6 +112,7 @@ export const addPhotosToAlbum = async (req, res) => {
 
 export const removePhotoFromAlbum = async (req, res) => {
   try {
+    const { id, photoId } = req.params;
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to remove photo" });
