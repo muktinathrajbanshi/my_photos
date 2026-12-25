@@ -98,6 +98,8 @@ export const addPhotosToAlbum = async (req, res) => {
     album.photos = updatedPhotos;
 
     await album.save();
+
+    const populated = await Album.findById;
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to add photos to album" });
