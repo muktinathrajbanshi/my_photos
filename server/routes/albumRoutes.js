@@ -19,3 +19,5 @@ albumRouter.get("/:id", getAlbumById);
 albumRouter.delete("/:id", deleteAlbum);
 albumRouter.post("/:id/photos", addPhotosToAlbum);
 albumRouter.delete("/:id/photos/:photoId", removePhotoFromAlbum);
+
+export default albumRouter;
