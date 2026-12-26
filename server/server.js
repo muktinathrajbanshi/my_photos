@@ -4,6 +4,7 @@ import "dotenv/config";
 import { connectDB } from "./config/db.js";
 import authRouter from "./routes/authRoutes.js";
 import mediaRouter from "./routes/mediaRoutes.js";
+import albumRouter from "./routes/albumRoutes.js";
 
 const app = express();
 
@@ -18,6 +19,7 @@ connectDB();
 app.get("/", (_req, res) => res.send("Server is live"));
 app.use("/api/auth", authRouter);
 app.use("/api/media", mediaRouter);
+app.use("/api/albums", albumRouter);
 
 app.use((error, _req, res, _next) => {
   console.error(error);
