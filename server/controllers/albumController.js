@@ -140,6 +140,8 @@ export const deleteAlbum = async (req, res) => {
       res.status(404).json({ message: "Album not found or permission denied" });
       return;
     }
+
+    res.json({ message: "Album deleted successfully" });
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to remove photo" });
