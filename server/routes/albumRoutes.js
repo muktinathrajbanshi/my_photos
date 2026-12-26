@@ -6,6 +6,7 @@ import {
   deleteAlbum,
   getAlbumById,
   getMyAlbums,
+  removePhotoFromAlbum,
 } from "../controllers/albumController.js";
 
 const albumRouter = Router();
@@ -17,3 +18,4 @@ albumRouter.get("/", getMyAlbums);
 albumRouter.get("/:id", getAlbumById);
 albumRouter.delete("/:id", deleteAlbum);
 albumRouter.post("/:id/photos", addPhotosToAlbum);
+albumRouter.delete("/:id/photos/:photoId", removePhotoFromAlbum);
