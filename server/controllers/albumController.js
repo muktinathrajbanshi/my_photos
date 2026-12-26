@@ -131,7 +131,14 @@ export const removePhotoFromAlbum = async (req, res) => {
 export const deleteAlbum = async (req, res) => {
   try {
     const { id, photoId } = req.params;
-    const album = await Album.findOneAndDelete({});
+    const album = await Album.findOneAndDelete({
+      _id: id,
+      owner: req.user?.id,
+    });
+
+    if (!album) {
+      res.status(404).json({ message: "Album not found or permission denied" });
+    }
   } catch (error) {
     console.log(error.message);
     res.status(500).json({ message: "Failed to remove photo" });
