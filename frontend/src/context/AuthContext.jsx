@@ -1,0 +1,7 @@
+import { createContext } from "react";
+
+const AuthContext = createContext(undefined);
+
+export const AuthProvider = ({ children }) => {
+  return <AuthContext.Provider></AuthContext.Provider>;
+};
