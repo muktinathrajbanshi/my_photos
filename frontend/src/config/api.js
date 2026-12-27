@@ -22,6 +22,7 @@ api.interceptors.request.use(
   (error) => {
     if (error.response?.status === 401) {
       const currentPath = window.location.pathname;
+      if(currentPath !== "/login")
     }
   },
 );
