@@ -24,6 +24,7 @@ api.interceptors.request.use(
       const currentPath = window.location.pathname;
       if (currentPath !== "/login") {
         localStorage.removeItem("token");
+        localStorage.removeItem("user");
       }
     }
   },
