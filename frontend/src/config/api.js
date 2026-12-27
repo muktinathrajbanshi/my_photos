@@ -28,5 +28,6 @@ api.interceptors.request.use(
         window.location.href = "/login";
       }
     }
+    return Promise.reject(error);
   },
 );
