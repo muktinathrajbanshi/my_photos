@@ -19,5 +19,9 @@ api.interceptors.request.use((config) => {
 // logout if token is expired
 api.interceptors.request.use(
   (response) => response,
-  () => {},
+  (error) => {
+    if (error.response?.status === 401) {
+      const currentPath = window.location.pathname;
+    }
+  },
 );
