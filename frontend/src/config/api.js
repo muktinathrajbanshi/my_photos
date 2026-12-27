@@ -6,3 +6,8 @@ export const api = axios.create({
     "Content-Type": "application/json",
   },
 });
+
+// add token to request if exist
+api.interceptors.request.use((config) => {
+  const token = localStorage.getItem("token");
+});
