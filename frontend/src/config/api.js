@@ -10,4 +10,7 @@ export const api = axios.create({
 // add token to request if exist
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("token");
+  if (token) {
+    config.headers.Authorization = `Bearer ${token}`;
+  }
 });
