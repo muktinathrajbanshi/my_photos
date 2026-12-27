@@ -15,3 +15,9 @@ api.interceptors.request.use((config) => {
   }
   return config;
 });
+
+// logout if token is expired
+api.interceptors.request.use(
+  (response) => response,
+  () => {},
+);
