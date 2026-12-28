@@ -1,4 +1,4 @@
-import { createContext, useState } from "react";
+import { createContext, useEffect, useState } from "react";
 
 const AuthContext = createContext(undefined);
 
@@ -10,6 +10,8 @@ export const AuthProvider = ({ children }) => {
   });
 
   const [Loading, setLoading] = useState(true);
+
+  useEffect(() => {}, [token]);
 
   value = {};
 
