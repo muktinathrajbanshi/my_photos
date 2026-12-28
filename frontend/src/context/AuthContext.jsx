@@ -1,4 +1,5 @@
 import { createContext, useEffect, useState } from "react";
+import { api } from "../config/api";
 
 const AuthContext = createContext(undefined);
 
@@ -11,7 +12,15 @@ export const AuthProvider = ({ children }) => {
 
   const [Loading, setLoading] = useState(true);
 
-  useEffect(() => {}, [token]);
+  useEffect(() => {
+    const verifyToken = async () => {
+      if (token) {
+        try {
+          const res = await api.get("/api/auth/me");
+        } catch (error) {}
+      }
+    };
+  }, [token]);
 
   value = {};
 
