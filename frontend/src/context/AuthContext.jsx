@@ -17,6 +17,9 @@ export const AuthProvider = ({ children }) => {
       if (token) {
         try {
           const res = await api.get("/api/auth/me");
+          if (res.data.user) {
+            setUser(res.data.user);
+          }
         } catch (error) {}
       }
     };
