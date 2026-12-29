@@ -27,6 +27,7 @@ export const AuthProvider = ({ children }) => {
       }
       setLoading(false);
     };
+    verifyToken();
   }, [token]);
 
   const logout = () => {
