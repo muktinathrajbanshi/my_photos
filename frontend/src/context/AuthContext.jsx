@@ -35,7 +35,8 @@ export const AuthProvider = ({ children }) => {
     const { token: receivedToken, user: receivedUser } = res.data;
     setToken(receivedToken);
     setUser(receivedUser);
-    localStorage.setItem("user", JSON.stringify(res.data.user));
+    localStorage.setItem("token", receivedToken);
+    localStorage.setItem("user", JSON.stringify(receivedUser));
   };
 
   const logout = () => {
