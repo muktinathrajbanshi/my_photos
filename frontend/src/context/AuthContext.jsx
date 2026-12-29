@@ -32,7 +32,7 @@ export const AuthProvider = ({ children }) => {
 
   const login = async (email, password) => {
     const res = await api.post("/api/auth/login", { email, password });
-    const {} = res.data;
+    const { token: receivedToken, user } = res.data;
   };
 
   const logout = () => {
