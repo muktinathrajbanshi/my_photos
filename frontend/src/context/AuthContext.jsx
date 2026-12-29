@@ -31,7 +31,8 @@ export const AuthProvider = ({ children }) => {
   }, [token]);
 
   const login = async (email, password) => {
-    const res = await api.post("/api/auth/login");
+    const res = await api.post("/api/auth/login", { email, password });
+    const {} = res.data;
   };
 
   const logout = () => {
