@@ -21,8 +21,11 @@ export const AuthProvider = ({ children }) => {
             setUser(res.data.user);
             localStorage.setItem("user", JSON.stringify(res.data.user));
           }
-        } catch (error) {}
+        } catch (error) {
+          logout();
+        }
       }
+      setLoading(false);
     };
   }, [token]);
 
