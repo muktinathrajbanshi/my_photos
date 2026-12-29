@@ -19,6 +19,7 @@ export const AuthProvider = ({ children }) => {
           const res = await api.get("/api/auth/me");
           if (res.data.user) {
             setUser(res.data.user);
+            localStorage.setItem("user", JSON.stringify(res.data.user));
           }
         } catch (error) {}
       }
