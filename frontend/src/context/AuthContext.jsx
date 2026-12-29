@@ -30,6 +30,10 @@ export const AuthProvider = ({ children }) => {
     verifyToken();
   }, [token]);
 
+  const login = async (email, password) => {
+    const res = await api.post("/api/auth/login");
+  };
+
   const logout = () => {
     setToken(null);
     setUser(null);
