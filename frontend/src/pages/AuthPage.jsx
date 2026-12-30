@@ -51,6 +51,10 @@ const AuthPage = () => {
       if (isLogin) {
         await login(form.email, form.password);
         toast.success("Welcome back!");
+      } else {
+        if (!form.name.trim()) {
+          toast.error("Please enter your name");
+        }
       }
     } catch (error) {}
   };
