@@ -42,7 +42,7 @@ const AuthPage = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    navigate("/");
+    setLoading(true);
   };
 
   return (
