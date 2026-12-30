@@ -60,7 +60,9 @@ const AuthPage = () => {
         toast.success("Account created successfully!");
       }
       navigate("/");
-    } catch (error) {}
+    } catch (error) {
+      toast.error(error.response?.data?.message || "Authentication failed");
+    }
   };
 
   return (
