@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { EyeOff, Eye } from "lucide-react";
 import Loading from "../components/common/Loading";
+import { useAuth } from "../context/AuthContext";
 
 const Input = ({
   label,
@@ -36,6 +37,8 @@ const AuthPage = () => {
     rememberMe: true,
   });
 
+  const {login, register} = useAuth()
+
   const navigate = useNavigate();
 
   const update = (key, value) => setForm((prev) => ({ ...prev, [key]: value }));
@@ -43,6 +46,14 @@ const AuthPage = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
+
+    try {
+      if(isLogin){
+        await 
+      }
+    } catch (error) {
+      
+    }
   };
 
   return (
