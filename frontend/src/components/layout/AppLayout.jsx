@@ -30,7 +30,7 @@ const AppLayout = () => {
   }
 
   if (!token) {
-    return <Navigate />;
+    return <Navigate to="/login" />;
   }
 
   const handleUploadSuccess = () => {
