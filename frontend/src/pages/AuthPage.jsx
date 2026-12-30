@@ -50,6 +50,7 @@ const AuthPage = () => {
     try {
       if (isLogin) {
         await login(form.email, form.password);
+        toast.success("Welcome back!");
       }
     } catch (error) {}
   };
