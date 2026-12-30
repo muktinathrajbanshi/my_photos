@@ -1,4 +1,4 @@
-import { Outlet, useLocation, useNavigate } from "react-router-dom";
+import { Navigate, Outlet, useLocation, useNavigate } from "react-router-dom";
 import Navbar from "./Navbar";
 import { useEffect, useState } from "react";
 import Sidebar from "./Sidebar";
@@ -27,6 +27,10 @@ const AppLayout = () => {
 
   if (loading) {
     return <Loading />;
+  }
+
+  if (!token) {
+    return <Navigate />;
   }
 
   const handleUploadSuccess = () => {
