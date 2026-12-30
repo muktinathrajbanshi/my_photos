@@ -5,9 +5,10 @@ import Sidebar from "./Sidebar";
 import CreateAlbumModal from "../albums/CreateAlbumModal";
 import UploadModal from "../photos/UploadModal";
 import { useAuth } from "../../context/AuthContext";
+import Loading from "../common/Loading";
 
 const AppLayout = () => {
-  const {} = useAuth();
+  const { token, loading } = useAuth();
 
   const [searchQuery, setSearchQuery] = useState("");
   const [isUploadOpen, setIsUploadOpen] = useState(false);
@@ -23,6 +24,10 @@ const AppLayout = () => {
   useEffect(() => {
     setIsMobileSidebarOpen(false);
   }, [location.pathname]);
+
+  if (loading) {
+    return <Loading />;
+  }
 
   const handleUploadSuccess = () => {
     window.dispatchEvent(new CustomEvent("media-uploaded"));
