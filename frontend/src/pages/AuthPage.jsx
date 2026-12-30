@@ -37,7 +37,7 @@ const AuthPage = () => {
     rememberMe: true,
   });
 
-  const {login, register} = useAuth()
+  const { login, register } = useAuth();
 
   const navigate = useNavigate();
 
@@ -48,12 +48,10 @@ const AuthPage = () => {
     setLoading(true);
 
     try {
-      if(isLogin){
-        await 
+      if (isLogin) {
+        await login(form.email, form.password);
       }
-    } catch (error) {
-      
-    }
+    } catch (error) {}
   };
 
   return (
