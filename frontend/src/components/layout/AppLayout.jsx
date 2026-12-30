@@ -4,8 +4,11 @@ import { useEffect, useState } from "react";
 import Sidebar from "./Sidebar";
 import CreateAlbumModal from "../albums/CreateAlbumModal";
 import UploadModal from "../photos/UploadModal";
+import { useAuth } from "../../context/AuthContext";
 
 const AppLayout = () => {
+  const {} = useAuth();
+
   const [searchQuery, setSearchQuery] = useState("");
   const [isUploadOpen, setIsUploadOpen] = useState(false);
   const [isMobileSidebarOpen, setIsMobileSidebarOpen] = useState(false);
