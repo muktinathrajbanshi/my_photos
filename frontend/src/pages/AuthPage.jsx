@@ -59,6 +59,7 @@ const AuthPage = () => {
         await register(form.name, form.email, form.password);
         toast.success("Account created successfully!");
       }
+      navigate("/");
     } catch (error) {}
   };
 
