@@ -20,6 +20,7 @@ const PhotosPage = () => {
     try {
       const params = new URLSearchParams();
       if (searchQuery) params.append("q", searchQuery);
+      if (filterType !== "all") params.append("type");
     } catch (error) {}
   };
 
