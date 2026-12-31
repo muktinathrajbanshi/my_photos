@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
+import { useAuth } from "../../context/AuthContext";
 
 const Navbar = ({
   searchQuery,
@@ -15,9 +16,7 @@ const Navbar = ({
   onUploadClick,
   onToggleSidebar,
 }) => {
-  const { user } = {
-    user: { name: "Muktinath Raj", email: "muktinat@example.com" },
-  };
+  const { user } = useAuth();
 
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const dropdownRef = useRef(null);
