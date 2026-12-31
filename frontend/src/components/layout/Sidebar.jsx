@@ -10,7 +10,6 @@ import {
 import { useEffect, useState } from "react";
 
 import { NavLink } from "react-router-dom";
-import { DUMMY_STATS } from "../../assets/assets";
 import { api } from "../../config/api";
 
 const Sidebar = ({
