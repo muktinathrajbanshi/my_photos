@@ -11,6 +11,7 @@ import { useEffect, useState } from "react";
 
 import { NavLink } from "react-router-dom";
 import { DUMMY_STATS } from "../../assets/assets";
+import { api } from "../../config/api";
 
 const Sidebar = ({
   onCreateAlbumClick,
@@ -21,7 +22,9 @@ const Sidebar = ({
   const [stats, setStats] = useState(null);
 
   const fetchStats = async () => {
-    setStats(DUMMY_STATS);
+    try {
+      const res = await api;
+    } catch (error) {}
   };
 
   useEffect(() => {
