@@ -24,6 +24,7 @@ const Sidebar = ({
   const fetchStats = async () => {
     try {
       const res = await api.get("/api/media/stats");
+      setStats(res.data);
     } catch (error) {}
   };
 
