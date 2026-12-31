@@ -62,6 +62,8 @@ const AuthPage = () => {
       navigate("/");
     } catch (error) {
       toast.error(error.response?.data?.message || "Authentication failed");
+    } finally {
+      setLoading(false);
     }
   };
 
