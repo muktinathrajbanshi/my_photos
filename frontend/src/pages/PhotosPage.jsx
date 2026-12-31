@@ -18,11 +18,9 @@ const PhotosPage = () => {
 
   const fetchPhotos = async () => {
     try {
-      const params = new URLSearchParams()
-      if(searchQuery)
-    } catch (error) {
-      
-    }
+      const params = new URLSearchParams();
+      if (searchQuery) params.append("q", searchQuery);
+    } catch (error) {}
   };
 
   useEffect(() => {
