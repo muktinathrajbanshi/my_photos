@@ -25,7 +25,9 @@ const Sidebar = ({
     try {
       const res = await api.get("/api/media/stats");
       setStats(res.data);
-    } catch (error) {}
+    } catch (error) {
+      console.log(error?.message);
+    }
   };
 
   useEffect(() => {
