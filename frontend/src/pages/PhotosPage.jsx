@@ -22,6 +22,7 @@ const PhotosPage = () => {
       if (searchQuery) params.append("q", searchQuery);
       if (filterType !== "all") params.append("type", filterType);
       const queryString = params.toString();
+      const url = queryString ? `/api/media?${queryString}` : "/api/media";
     } catch (error) {}
   };
 
