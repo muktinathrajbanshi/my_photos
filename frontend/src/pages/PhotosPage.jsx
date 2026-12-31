@@ -17,10 +17,12 @@ const PhotosPage = () => {
   const [activePhoto, setActivePhoto] = useState(null);
 
   const fetchPhotos = async () => {
-    setTimeout(() => {
-      setPhotos(DUMMY_MEDIA);
-      setLoading(false);
-    }, 1000);
+    try {
+      const params = new URLSearchParams()
+      if(searchQuery)
+    } catch (error) {
+      
+    }
   };
 
   useEffect(() => {
