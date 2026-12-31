@@ -16,7 +16,7 @@ const Navbar = ({
   onUploadClick,
   onToggleSidebar,
 }) => {
-  const { user } = useAuth();
+  const { user, logout } = useAuth();
 
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const dropdownRef = useRef(null);
@@ -107,7 +107,7 @@ const Navbar = ({
                 <button
                   onClick={() => {
                     setDropdownOpen(false);
-                    navigate("/login");
+                    logout();
                   }}
                   className="navbar-logout-btn"
                 >
