@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 import { useOutletContext } from "react-router-dom";
-import { DUMMY_MEDIA } from "../assets/assets";
 import { Film, ImageIcon, Upload } from "lucide-react";
 import Loading from "../components/common/Loading";
 import PhotoGrid from "../components/photos/PhotoGrid";
 import { PhotoLightbox } from "../components/photos/PhotoLightbox";
 import BulkSelectionBar from "../components/photos/BulkSelectionBar";
+import { toast } from "react-hot-toast";
 
 const PhotosPage = () => {
   const { searchQuery, onOpenUpload, openCreateAlbum } = useOutletContext();
@@ -27,14 +27,20 @@ const PhotosPage = () => {
       const res = await api.get(url);
       setPhotos(res.data.media || []);
       setPhotos();
-    } catch (error) {
+    } catch {
       toast.error("Failed to load media");
+    } finally {
+      setLoading(false);
     }
   };
 
   useEffect(() => {
     fetchPhotos();
   }, [searchQuery, filterType]);
+
+  useEffect(() => {
+    const handleRefresh = () => fetchPhotos();
+  }, []);
 
   const toggleSelect = (id) => {
     setSelectedIds((prev) =>
