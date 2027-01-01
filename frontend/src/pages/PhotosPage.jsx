@@ -23,6 +23,8 @@ const PhotosPage = () => {
       if (filterType !== "all") params.append("type", filterType);
       const queryString = params.toString();
       const url = queryString ? `/api/media?${queryString}` : "/api/media";
+
+      const res = await api.get(url);
     } catch (error) {}
   };
 
