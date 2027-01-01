@@ -54,7 +54,8 @@ const PhotosPage = () => {
 
   const toggleFavorite = async (id) => {
     try {
-      const res = await api.patch(`/api/media/${id}`);
+      const res = await api.patch(`/api/media/${id}/favorite`);
+      const updated = res.data.media;
     } catch (error) {}
   };
 
