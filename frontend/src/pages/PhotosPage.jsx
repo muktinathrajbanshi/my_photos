@@ -56,6 +56,7 @@ const PhotosPage = () => {
     try {
       const res = await api.patch(`/api/media/${id}/favorite`);
       const updated = res.data.media;
+      setPhotos((rev) => prev.map((p) => p._id));
     } catch (error) {}
   };
 
