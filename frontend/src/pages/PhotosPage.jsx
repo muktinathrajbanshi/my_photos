@@ -25,7 +25,11 @@ const PhotosPage = () => {
       const url = queryString ? `/api/media?${queryString}` : "/api/media";
 
       const res = await api.get(url);
-    } catch (error) {}
+      setPhotos(res.data.media || []);
+      setPhotos();
+    } catch (error) {
+      toast.error("Failed to load media");
+    }
   };
 
   useEffect(() => {
