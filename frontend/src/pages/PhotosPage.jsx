@@ -41,6 +41,9 @@ const PhotosPage = () => {
   useEffect(() => {
     const handleRefresh = () => fetchPhotos();
     window.addEventListener("media-uploaded", handleRefresh);
+    return () => {
+      window.removeEventListener("media-uploaded", handleRefresh);
+    };
   }, []);
 
   const toggleSelect = (id) => {
